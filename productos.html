@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#005193" />
+    <title>Catálogo de Productos | IMPERTAP SANTANDER</title>
+    <meta
+      name="description"
+      content="Explora nuestro catálogo completo de impermeabilizantes y soluciones Fester con fichas técnicas."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/gota.svg" />
+    <script type="module" src="js/catalog.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="wrap nav-inner">
+        <a class="brand" href="index.html" aria-label="Impertap Santander, inicio"
+          ><img class="logo" src="assets/logo-claro.svg" alt="Impertap Santander Impermeabilizantes"
+        /></a>
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a><a href="index.html#ubicaciones">Sucursales</a
+          ><a href="index.html#productos" aria-current="page">Productos</a
+          ><a href="index.html#presupuestos">Presupuestos</a><a href="index.html#galeria">Galería</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn primary nav-quote" href="index.html#presupuestos"
+            >Cotizar ahora<span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/arrow-up-right.svg')"
+            ></span
+          ></a>
+          <a class="btn primary mobile-quote" href="index.html#presupuestos">Cotizar</a>
+          <button
+            type="button"
+            class="menu-button"
+            id="open-menu"
+            aria-haspopup="dialog"
+            aria-label="Abrir menú"
+          >
+            <span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/menu.svg')"
+            ></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <dialog class="mobile-menu" id="mobile-menu" aria-label="Menú principal">
+      <div class="menu-top">
+        <img class="logo" src="assets/logo-claro.svg" alt="Impertap Santander Impermeabilizantes" /><button
+          class="icon-btn"
+          type="button"
+          data-close
+          aria-label="Cerrar menú"
+        >
+          <span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/x.svg')"></span>
+        </button>
+      </div>
+      <nav>
+        <a href="index.html">Inicio</a><a href="index.html#ubicaciones">Sucursales</a
+        ><a href="index.html#productos" aria-current="page">Productos</a
+        ><a href="index.html#presupuestos">Presupuestos</a><a href="index.html#galeria">Galería</a>
+      </nav>
+    </dialog>
+    <main id="contenido">
+      <section class="catalog-hero">
+        <div class="wrap">
+          <p class="breadcrumb"><a href="index.html">Inicio</a><span>/</span> Catálogo de productos</p>
+          <p class="eyebrow"><span></span>Impermeabilizantes y complementos Fester</p>
+          <h1>
+            CATÁLOGO COMPLETO<br class="desktop-break" />
+            DE PRODUCTOS
+          </h1>
+          <p class="lead">
+            Explora sistemas de impermeabilización y materiales para preparar, reforzar y proteger tu
+            proyecto.
+          </p>
+        </div>
+      </section>
+      <section class="catalog-filters" aria-label="Búsqueda y filtros">
+        <div class="wrap">
+          <label class="search-wrap"
+            ><span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/search.svg')"
+            ></span
+            ><span class="sr-only">Buscar productos</span
+            ><input id="search" type="search" placeholder="Buscar por nombre, aplicación o año de garantía…"
+          /></label>
+          <div class="pills" aria-label="Categorías"></div>
+        </div>
+      </section>
+      <section class="section catalog-body">
+        <div class="wrap">
+          <div class="results-head">
+            <h2>PRODUCTOS FESTER</h2>
+            <p id="result-count" aria-live="polite"></p>
+          </div>
+          <div id="catalog-grid" class="product-grid"></div>
+          <p class="section-note">Catálogo de muestra. Precios, rendimientos e inventario de demostración.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a href="index.html"
+            ><img class="logo" src="assets/logo-claro.svg" alt="Impertap Santander Impermeabilizantes"
+          /></a>
+          <div class="footer-dealer">
+            <img class="fester" src="assets/logo-impertap-fester.png" alt="Fester" />
+            <span>Distribuidor autorizado</span>
+          </div>
+        </div>
+        <div>
+          <h3>Explora</h3>
+          <a href="index.html">Inicio</a><a href="index.html#ubicaciones">Sucursales</a
+          ><a href="index.html#productos">Productos</a><a href="index.html#presupuestos">Presupuestos</a
+          ><a href="index.html#galeria">Galería</a>
+        </div>
+        <div id="footer-categories"><h3>Categorías</h3></div>
+        <div>
+          <h3>Contacto</h3>
+          <button type="button" class="btn footer-action" data-advice>
+            Hablar con un asesor<span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/arrow-up-right.svg')"
+            ></span></button
+          ><a href="index.html#ubicaciones">Consultar horarios y atención</a>
+        </div>
+      </div>
+      <div class="wrap footer-base">
+        <span data-copyright></span
+        ><button type="button" data-privacy>Aviso de privacidad</button>
+      </div>
+    </footer>
+    <dialog id="details-dialog" class="drawer" aria-labelledby="dialog-title">
+      <div class="drawer-inner">
+        <button type="button" class="icon-btn drawer-close" data-close aria-label="Cerrar ficha">
+          <span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/x.svg')"></span>
+        </button>
+        <div id="dialog-content"></div>
+      </div>
+    </dialog>
+    <noscript>Activa JavaScript para usar el catálogo y el cotizador interactivo.</noscript>
+  </body>
+</html>

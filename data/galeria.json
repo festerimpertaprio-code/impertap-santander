@@ -1,20 +1,22 @@
 {
-    "items": [
-      {
-        "titulo": "Sistema Prefabricado",
-        "subtitulo": "Aplicación profesional en losa de concreto",
-        "imagen": "/assets/galeria-prefabricado.webp"
-      },
-      {
-        "titulo": "Sistema Acrílico",
-        "subtitulo": "Protección elastomérica y acabado reflectivo",
-        "imagen": "/assets/galeria-acrilico.webp"
-      },
-      {
-        "titulo": "Aplicación Técnica",
-        "subtitulo": "Personal certificado y garantía por escrito",
-        "imagen": "/assets/galeria-aplicacion.webp"
-      }
-    ]
-  }
-  
+  "items": [
+    {
+      "titulo": "Cubierta industrial",
+      "subtitulo": "Sistema prefabricado",
+      "imagen": "/assets/galeria-prefabricado.webp",
+      "alt": "Cubierta industrial con mantos impermeables y juntas paralelas"
+    },
+    {
+      "titulo": "Azotea residencial",
+      "subtitulo": "Sistema acrílico",
+      "imagen": "/assets/galeria-acrilico.webp",
+      "alt": "Azotea residencial con recubrimiento impermeable blanco"
+    },
+    {
+      "titulo": "Aplicación sobre losa",
+      "subtitulo": "Proceso de aplicación",
+      "imagen": "/assets/galeria-aplicacion.webp",
+      "alt": "Aplicador distribuyendo un recubrimiento en una losa con rodillo"
+    }
+  ]
+}

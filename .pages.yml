@@ -15,6 +15,21 @@ content:
       - { name: boton_titulo, label: "Título del botón", type: string, required: true }
       - { name: boton_link, label: "Link del botón", type: string, required: true }
 
+      - { name: titulo_acento, label: "Título en azul", type: string }
+      - name: diapositivas
+        label: "Diapositivas del carrusel"
+        type: object
+        list: true
+        fields:
+          - { name: etiqueta, label: "Etiqueta superior", type: string }
+          - { name: imagen, label: "Imagen", type: image, required: true }
+          - { name: alt, label: "Descripción de imagen", type: string }
+          - { name: titulo, label: "Título", type: string }
+          - { name: descripcion, label: "Descripción", type: text }
+          - { name: boton_titulo, label: "Texto del botón", type: string }
+          - { name: boton_link, label: "Destino del botón", type: string }
+          - { name: sucursal, label: "ID de sucursal a mostrar en el mapa", type: string }
+
   - name: sucursales
     label: "Sucursales"
     type: file
@@ -26,6 +41,7 @@ content:
         type: object
         list: true
         fields:
+          - { name: id, label: "Identificador para enlaces", type: string }
           - { name: orden, label: "Orden", type: number, required: true }
           - { name: nombre, label: "Nombre de la sucursal", type: string, required: true }
           - { name: direccion, label: "Dirección escrita", type: string, required: true }
@@ -46,11 +62,14 @@ content:
         type: object
         list: true
         fields:
+          - { name: id, label: "Identificador para enlaces", type: string }
           - { name: orden, label: "Orden", type: number, required: true }
           - { name: nombre, label: "Nombre", type: string, required: true }
           - { name: imagen, label: "Imagen", type: image, required: true }
           - { name: durabilidad, label: "Durabilidad (ej. 10 años)", type: string }
-          - { name: tipo, label: "Tipo", type: select, options: { values: ["Acrílico", "Prefabricado", "Asfáltico", "Sellador", "Complemento"] } }
+          - { name: tipo, label: "Tipo", type: select, options: { values: ["Acrílico", "Prefabricado", "Asfáltico", "Sellador", "Complemento", "Poliuretano"] } }
+          - { name: etiqueta, label: "Etiqueta del material", type: string }
+          - { name: unidad, label: "Unidad de precio", type: string }
           - { name: cantidad, label: "Cantidad / Presentación (ej. Cubeta 19 L)", type: string }
           - { name: rendimiento, label: "Rendimiento (ej. 19 m² / cubeta)", type: string }
           - { name: precio, label: "Precio (MXN)", type: number }
@@ -78,3 +97,4 @@ content:
           - { name: titulo, label: "Título", type: string, required: true }
           - { name: subtitulo, label: "Subtítulo", type: string, required: true }
           - { name: imagen, label: "Imagen", type: image, required: true }
+          - { name: alt, label: "Descripción de imagen", type: string }

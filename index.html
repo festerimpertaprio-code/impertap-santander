@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#005193" />
+    <title>IMPERTAP SANTANDER | Impermeabilizantes Fester en Pachuca, Tulancingo y Tula</title>
+    <meta
+      name="description"
+      content="Distribuidor autorizado Fester en Hidalgo. Venta y aplicación profesional de impermeabilizantes con garantía por escrito. Calcula tu presupuesto en línea."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/gota.svg" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="wrap nav-inner">
+        <a class="brand" href="index.html" aria-label="Impertap Santander, inicio"
+          ><img class="logo" src="assets/logo-claro.svg" alt="Impertap Santander Impermeabilizantes"
+        /></a>
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="index.html" aria-current="page">Inicio</a><a href="#ubicaciones">Sucursales</a
+          ><a href="#productos">Productos</a><a href="#presupuestos">Presupuestos</a
+          ><a href="#galeria">Galería</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn primary nav-quote" href="#presupuestos"
+            >Cotizar ahora<span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/arrow-up-right.svg')"
+            ></span
+          ></a>
+          <a class="btn primary mobile-quote" href="#presupuestos">Cotizar</a>
+          <button
+            type="button"
+            class="menu-button"
+            id="open-menu"
+            aria-haspopup="dialog"
+            aria-label="Abrir menú"
+          >
+            <span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/menu.svg')"
+            ></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <dialog class="mobile-menu" id="mobile-menu" aria-label="Menú principal">
+      <div class="menu-top">
+        <img class="logo" src="assets/logo-claro.svg" alt="Impertap Santander Impermeabilizantes" /><button
+          class="icon-btn"
+          type="button"
+          data-close
+          aria-label="Cerrar menú"
+        >
+          <span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/x.svg')"></span>
+        </button>
+      </div>
+      <nav>
+        <a href="index.html" aria-current="page">Inicio</a><a href="#ubicaciones">Sucursales</a
+        ><a href="#productos">Productos</a><a href="#presupuestos">Presupuestos</a
+        ><a href="#galeria">Galería</a>
+      </nav>
+    </dialog>
+    <main id="contenido">
+      <section class="hero wrap" id="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow"><span></span></p>
+          <img
+            class="fester-logo"
+            src="assets/logo-impertap-fester.png"
+            width="1256"
+            height="548"
+            alt="Fester"
+          />
+          <h1 id="hero-title">
+            <span class="hero-title-line"></span><br /><span class="hero-accent"></span>
+          </h1>
+          <p class="lead"></p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#presupuestos"
+              ><span data-label></span
+              ><span
+                class="ico"
+                aria-hidden="true"
+                style="--icon:url('assets/lucide/arrow-down.svg')"
+              ></span></a
+            ><a class="btn secondary" href="#ubicaciones"
+              >Ver sucursales<span
+                class="ico"
+                aria-hidden="true"
+                style="--icon:url('assets/lucide/arrow-up-right.svg')"
+              ></span
+            ></a>
+          </div>
+          <ul class="trust">
+            <li>
+              <span
+                class="ico"
+                aria-hidden="true"
+                style="--icon:url('assets/lucide/shield-check.svg')"
+              ></span
+              ><span>Garantías de<br /><strong>3 a 15+ años</strong></span>
+            </li>
+            <li>
+              <span
+                class="ico"
+                aria-hidden="true"
+                style="--icon:url('assets/lucide/hard-hat.svg')"
+              ></span
+              ><span>Asesoría técnica<br /><strong>especializada</strong></span>
+            </li>
+            <li>
+              <span
+                class="ico"
+                aria-hidden="true"
+                style="--icon:url('assets/lucide/truck.svg')"
+              ></span
+              ><span>Entrega en<br /><strong>sucursal y obra</strong></span>
+            </li>
+          </ul>
+        </div>
+        <div class="data-dc-tpl hero-visual" role="region" aria-label="Aplicación y sucursales Fester"></div>
+      </section>
+      <section class="section wrap" id="ubicaciones">
+        <div class="section-head">
+          <p class="eyebrow"><span></span>Encuéntranos en Hidalgo</p>
+          <h2>NUESTRAS SUCURSALES</h2>
+          <p>Consulta los datos de cada sucursal y abre la ruta en Google Maps.</p>
+        </div>
+        <div class="locations-grid">
+          <ul class="branch-list" aria-label="Directorio de sucursales"></ul>
+          <figure class="branch-map">
+            <img id="branch-map-image" width="1254" height="1254" alt="" loading="lazy" />
+            <figcaption class="map-label">
+              <strong id="branch-map-name"></strong>
+              <a class="map-pin" target="_blank" rel="noopener"
+                ><span
+                  class="ico"
+                  aria-hidden="true"
+                  style="--icon:url('assets/lucide/map-pin-house.svg')"
+                ></span>
+                Abrir en Google Maps</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="section soft" id="productos">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow"><span></span>Catálogo Fester</p>
+            <div class="head-line">
+              <h2>
+                SISTEMAS IMPERMEABILIZANTES<br class="desktop-break" />
+                DESTACADOS
+              </h2>
+              <a class="btn secondary" href="productos.html"
+                >Ver catálogo completo<span
+                  class="ico"
+                  aria-hidden="true"
+                  style="--icon:url('assets/lucide/arrow-up-right.svg')"
+                ></span
+              ></a>
+            </div>
+          </div>
+          <div class="quick-stack"></div>
+          <p class="section-note">
+            Precios y rendimientos de referencia para el prototipo. Consulta la ficha y confirma
+            disponibilidad al cotizar.
+          </p>
+        </div>
+      </section>
+      <section class="section soft" id="presupuestos">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow"><span></span>Material y aplicación</p>
+            <h2>PRESUPUESTOS</h2>
+            <p>Indica el área y el estado de tu losa para comparar los sistemas Fester.</p>
+          </div>
+          <div class="budget-controls">
+            <div>
+              <label class="field-label" for="area">Área total del proyecto</label>
+              <div class="input-shell">
+                <input
+                  id="area"
+                  type="number"
+                  min="0.01"
+                  max="10000000"
+                  step="any"
+                  inputmode="decimal"
+                  placeholder="Ej. 100"
+                /><span>m²</span>
+              </div>
+              <div class="presets">
+                <button type="button" class="btn small" data-area="50" aria-pressed="false">50 m²</button
+                ><button type="button" class="btn small" data-area="100" aria-pressed="false">100 m²</button
+                ><button type="button" class="btn small" data-area="200" aria-pressed="false">200 m²</button>
+              </div>
+              <details class="helper">
+                <summary>
+                  <span
+                    class="ico"
+                    aria-hidden="true"
+                    style="--icon:url('assets/lucide/calculator.svg')"
+                  ></span>
+                  Calcular con largo y ancho
+                  <span
+                    class="ico"
+                    aria-hidden="true"
+                    style="--icon:url('assets/lucide/chevron-down.svg')"
+                  ></span>
+                </summary>
+                <div class="calc-fields">
+                  <label
+                    >Largo (m)<input id="length" type="number" min="0.01" step="any" inputmode="decimal"
+                  /></label>
+                  <label
+                    >Ancho (m)<input id="width" type="number" min="0.01" step="any" inputmode="decimal"
+                  /></label>
+                  <button type="button" class="btn secondary" id="compute-area">Usar superficie</button>
+                </div>
+                <p id="dimensions-error" class="field-error" role="status"></p>
+              </details>
+            </div>
+            <fieldset class="surface-condition">
+              <legend>¿Mi losa ya tiene material impermeable?</legend>
+              <div class="surface-options">
+                <label><input type="radio" name="surface-condition" value="si" /> Sí</label>
+                <label><input type="radio" name="surface-condition" value="no" /> No</label>
+              </div>
+              <p class="section-note" id="budget-adjustment" hidden>
+                La tarifa con material previo incluye un ajuste provisional cuando el sistema no tiene un
+                precio específico.
+              </p>
+            </fieldset>
+          </div>
+          <div class="budget-results">
+            <h3>Compara los sistemas</h3>
+            <p class="budget-status" id="budget-status" role="status"></p>
+            <div class="budget-tables"></div>
+            <p class="section-note">
+              Precios estimados sujetos a validación en sucursal según las condiciones físicas de la losa.
+            </p>
+            <div class="budget-send">
+              <p id="budget-selection" aria-live="polite">
+                Elige un material en la tabla para preparar el presupuesto.
+              </p>
+              <button type="button" class="btn primary" id="send-budget" disabled>
+                <span
+                  class="ico"
+                  aria-hidden="true"
+                  style="--icon:url('assets/lucide/message-circle.svg')"
+                ></span>
+                Enviar presupuesto por WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section project-gallery" id="galeria" aria-labelledby="gallery-title">
+        <div class="wrap">
+          <header class="gallery-heading">
+            <p class="eyebrow"><span></span>Impermeabilización en obra</p>
+            <h2 id="gallery-title">GALERÍA DE PROYECTOS</h2>
+          </header>
+          <ul class="gallery-grid"></ul>
+          <p class="section-note gallery-disclosure">
+            Imágenes ilustrativas de los sistemas y su aplicación.
+          </p>
+          <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-dialog-title">
+            <div class="gallery-dialog-heading">
+              <div aria-live="polite">
+                <p class="gallery-dialog-category"></p>
+                <h3 id="gallery-dialog-title"></h3>
+              </div>
+              <button class="gallery-arrow" type="button" data-close aria-label="Cerrar fotografía" autofocus>
+                <span
+                  class="ico"
+                  aria-hidden="true"
+                  style="--icon:url('assets/lucide/x.svg')"
+                ></span>
+              </button>
+            </div>
+            <img class="gallery-full-image" alt="" />
+            <div class="gallery-dialog-navigation" role="group" aria-label="Navegación de fotografías">
+              <button
+                class="gallery-arrow gallery-arrow-prev"
+                type="button"
+                data-gallery-view="prev"
+                aria-label="Imagen anterior"
+              >
+                <span
+                  class="ico"
+                  aria-hidden="true"
+                  style="--icon:url('assets/lucide/arrow-up-right.svg')"
+                ></span>
+              </button>
+              <span class="gallery-position"></span>
+              <button
+                class="gallery-arrow gallery-arrow-next"
+                type="button"
+                data-gallery-view="next"
+                aria-label="Imagen siguiente"
+              >
+                <span
+                  class="ico"
+                  aria-hidden="true"
+                  style="--icon:url('assets/lucide/arrow-up-right.svg')"
+                ></span>
+              </button>
+            </div>
+          </dialog>
+        </div>
+      </section>
+      <section class="volume">
+        <div class="wrap volume-inner">
+          <div>
+            <p class="eyebrow"><span></span>Contratistas y proyectos de gran escala</p>
+            <h2>¿TU PROYECTO SUPERA LOS 500 M²?</h2>
+            <p>Consulta precios por volumen, fichas técnicas y opciones de entrega para tu obra.</p>
+          </div>
+          <button type="button" class="btn primary" data-advice>
+            Hablar con un asesor técnico<span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/arrow-up-right.svg')"
+            ></span>
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a href="index.html"
+            ><img class="logo" src="assets/logo-claro.svg" alt="Impertap Santander Impermeabilizantes"
+          /></a>
+          <div class="footer-dealer">
+            <img class="fester" src="assets/logo-impertap-fester.png" alt="Fester" />
+            <span>Distribuidor autorizado</span>
+          </div>
+        </div>
+        <div>
+          <h3>Explora</h3>
+          <a href="index.html">Inicio</a><a href="#ubicaciones">Sucursales</a
+          ><a href="#productos">Productos</a><a href="#presupuestos">Presupuestos</a
+          ><a href="#galeria">Galería</a>
+        </div>
+        <div id="footer-categories"><h3>Categorías</h3></div>
+        <div>
+          <h3>Contacto</h3>
+          <button type="button" class="btn footer-action" data-advice>
+            Hablar con un asesor<span
+              class="ico"
+              aria-hidden="true"
+              style="--icon:url('assets/lucide/arrow-up-right.svg')"
+            ></span></button
+          ><a href="#ubicaciones">Consultar horarios y atención</a>
+        </div>
+      </div>
+      <div class="wrap footer-base">
+        <span data-copyright></span
+        ><button type="button" data-privacy>Aviso de privacidad</button>
+      </div>
+    </footer>
+    <dialog id="details-dialog" class="drawer" aria-labelledby="dialog-title">
+      <div class="drawer-inner">
+        <button type="button" class="icon-btn drawer-close" data-close aria-label="Cerrar ficha">
+          <span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/x.svg')"></span>
+        </button>
+        <div id="dialog-content"></div>
+      </div>
+    </dialog>
+    <noscript>Activa JavaScript para usar el catálogo y el cotizador interactivo.</noscript>
+  </body>
+</html>

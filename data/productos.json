@@ -1,22 +1,164 @@
 {
-    "items": [
-      {
-        "orden": 1,
-        "nombre": "Fester Acriton Green Shield",
-        "imagen": "/assets/green.webp",
-        "durabilidad": "6 años",
-        "tipo": "Acrílico",
-        "cantidad": "Cubeta 19 L",
-        "rendimiento": "19 m² / cubeta",
-        "precio": 0,
-        "destacado": true,
-        "ficha_tecnica": {
-          "usos": "Losas de concreto y azoteas expuestas. Acabado reflectivo.",
-          "preparacion": "Superficie limpia, seca y firme. Revisa el primario compatible y las juntas.",
-          "tiempo_secado": "Validar condiciones y tiempos en la ficha del fabricante.",
-          "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-        }
+  "items": [
+    {
+      "orden": 1,
+      "id": "acriton-10",
+      "nombre": "Fester Acriton Green Shield",
+      "imagen": "/assets/green.webp",
+      "durabilidad": "10 años",
+      "tipo": "Acrílico",
+      "etiqueta": "Acrílico",
+      "cantidad": "Cubeta 19 L",
+      "rendimiento": "19 m² / cubeta",
+      "unidad": "cubeta",
+      "precio": 2890,
+      "destacado": true,
+      "ficha_tecnica": {
+        "usos": "Losas de concreto y azoteas expuestas. Acabado reflectivo.",
+        "preparacion": "Superficie limpia, seca y firme. Revisa el primario compatible y las juntas.",
+        "tiempo_secado": "Validar condiciones y tiempos en la ficha del fabricante.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
       }
-    ]
-  }
-  
+    },
+    {
+      "orden": 2,
+      "id": "festermip",
+      "nombre": "Festermip APP Gravilla",
+      "imagen": "/assets/app.webp",
+      "durabilidad": "",
+      "tipo": "Prefabricado",
+      "etiqueta": "Prefabricado · APP",
+      "cantidad": "Rollo 10 m²",
+      "rendimiento": "8.9 m² / rollo",
+      "unidad": "rollo",
+      "precio": 1680,
+      "destacado": true,
+      "ficha_tecnica": {
+        "usos": "Membrana prefabricada para cubiertas y losas de concreto.",
+        "preparacion": "Revisa la compatibilidad del primario y el traslape indicado en ficha.",
+        "tiempo_secado": "El sistema se instala mediante termofusión por personal capacitado.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+      }
+    },
+    {
+      "orden": 3,
+      "id": "vaportite",
+      "nombre": "Fester Vaportite 550",
+      "imagen": "/assets/vaportite.webp",
+      "durabilidad": "",
+      "tipo": "Asfáltico",
+      "etiqueta": "Asfáltico",
+      "cantidad": "Cubeta 19 L",
+      "rendimiento": "12.65 m² / cubeta",
+      "unidad": "cubeta",
+      "precio": 2390,
+      "destacado": true,
+      "ficha_tecnica": {
+        "usos": "Cimientos y como barrera de vapor. Confirma el sistema para cada superficie.",
+        "preparacion": "Retira polvo y material suelto. Revisa la imprimación según el soporte.",
+        "tiempo_secado": "El intervalo depende de la capa y las condiciones de ventilación.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+      }
+    },
+    {
+      "orden": 4,
+      "id": "sellador",
+      "nombre": "Fester Acriton Sellador",
+      "imagen": "/assets/primer.webp",
+      "durabilidad": "",
+      "tipo": "Sellador",
+      "etiqueta": "Sellador · Primario",
+      "cantidad": "Cubeta 19 L",
+      "rendimiento": "95 m² / cubeta",
+      "unidad": "cubeta",
+      "precio": 1180,
+      "destacado": true,
+      "ficha_tecnica": {
+        "usos": "Primario para sistemas acrílicos sobre concreto, mortero y otras superficies compatibles.",
+        "preparacion": "Aplica sobre superficie limpia y estable. Consulta el sistema completo.",
+        "tiempo_secado": "Verifica el secado de la capa antes de seguir con el impermeabilizante.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+      }
+    },
+    {
+      "orden": 5,
+      "id": "hibrido",
+      "nombre": "Fester Acriton Híbrido",
+      "imagen": "/assets/hybrid.webp",
+      "durabilidad": "Hasta 25 años",
+      "tipo": "Poliuretano",
+      "etiqueta": "Híbrido",
+      "cantidad": "Cubeta 19 L",
+      "rendimiento": "12.7 m² / cubeta",
+      "unidad": "cubeta",
+      "precio": 5290,
+      "destacado": false,
+      "ficha_tecnica": {
+        "usos": "Azoteas y techos de lámina con el sistema compatible de Fester.",
+        "preparacion": "Inspecciona empalmes, fijaciones y canalones antes de aplicar.",
+        "tiempo_secado": "Considera las condiciones ambientales y el espesor de aplicación.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+      }
+    },
+    {
+      "orden": 6,
+      "id": "acrIflex",
+      "nombre": "Fester Acriflex",
+      "imagen": "/assets/mesh.webp",
+      "durabilidad": "",
+      "tipo": "Complemento",
+      "etiqueta": "Refuerzo · Poliéster",
+      "cantidad": "Rollo 1.10 × 100 m",
+      "rendimiento": "100 m² / rollo",
+      "unidad": "rollo",
+      "precio": 1470,
+      "destacado": false,
+      "ficha_tecnica": {
+        "usos": "Membrana de refuerzo para zonas críticas o sistemas completos compatibles.",
+        "preparacion": "Prepara los cortes y traslapes según la especificación del sistema.",
+        "tiempo_secado": "El secado depende del impermeabilizante que se combine con la malla.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+      }
+    },
+    {
+      "orden": 7,
+      "id": "cr66",
+      "nombre": "Fester CR-66 Fibre Force",
+      "imagen": "/assets/cr66.webp",
+      "durabilidad": "",
+      "tipo": "Complemento",
+      "etiqueta": "Cementoso · Reforzado",
+      "cantidad": "Juego 35 kg",
+      "rendimiento": "14 m² / juego",
+      "unidad": "juego",
+      "precio": 2680,
+      "destacado": false,
+      "ficha_tecnica": {
+        "usos": "Recubrimiento cementoso flexible para sustratos minerales compatibles.",
+        "preparacion": "Revisa la humedad del soporte y la preparación de los componentes en ficha.",
+        "tiempo_secado": "Consulta en ficha el tiempo entre capas y de puesta en servicio.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+      }
+    },
+    {
+      "orden": 8,
+      "id": "proshield",
+      "nombre": "Fester Acriton Proshield Max",
+      "imagen": "/assets/proshield.webp",
+      "durabilidad": "12 años",
+      "tipo": "Acrílico",
+      "etiqueta": "Acrílico",
+      "cantidad": "Cubeta 19 L",
+      "rendimiento": "12.7 m² / cubeta",
+      "unidad": "cubeta",
+      "precio": 3490,
+      "destacado": false,
+      "ficha_tecnica": {
+        "usos": "Mantenimiento y renovación de impermeabilización en cubiertas compatibles.",
+        "preparacion": "Inspecciona el recubrimiento existente y corrige desprendimientos.",
+        "tiempo_secado": "Consulta el intervalo de secado según el sistema y el clima.",
+        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+      }
+    }
+  ]
+}

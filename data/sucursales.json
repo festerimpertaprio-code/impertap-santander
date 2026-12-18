@@ -1,55 +1,59 @@
 {
-    "items": [
-      {
-        "orden": 1,
-        "nombre": "Fester Impertap Sucursal Pachuca Rio",
-        "direccion": "Actualizar dirección en Pages CMS",
-        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
-        "telefono": "Actualizar teléfono",
-        "maps_url": "https://share.google/86NdKELNaFx3iT6y9",
-        "imagen": "/assets/impertap-pachuca.webp",
-        "mapa_imagen": "/assets/mapa-pachuca-rio.webp"
-      },
-      {
-        "orden": 2,
-        "nombre": "Fester Impertap Sucursal Pachuca Canal",
-        "direccion": "Actualizar dirección en Pages CMS",
-        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
-        "telefono": "Actualizar teléfono",
-        "maps_url": "https://share.google/Kp1c2odRqm0047XJ7",
-        "imagen": "/assets/impertap-pachuca.webp",
-        "mapa_imagen": "/assets/mapa-pachuca-canal.webp"
-      },
-      {
-        "orden": 3,
-        "nombre": "Fester Impertap Sucursal Mineral de la Reforma",
-        "direccion": "Actualizar dirección en Pages CMS",
-        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
-        "telefono": "Actualizar teléfono",
-        "maps_url": "https://share.google/8KRq3HXEtJrvrcMU5",
-        "imagen": "/assets/impertap-pachuca.webp",
-        "mapa_imagen": "/assets/mapa-mineral.webp"
-      },
-      {
-        "orden": 4,
-        "nombre": "Fester Impertap Sucursal Tulancingo",
-        "direccion": "Actualizar dirección en Pages CMS",
-        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
-        "telefono": "Actualizar teléfono",
-        "maps_url": "https://share.google/IUX8ePxchRgRseaMI",
-        "imagen": "/assets/impertap-tulancingo.webp",
-        "mapa_imagen": "/assets/mapa-tulancingo.webp"
-      },
-      {
-        "orden": 5,
-        "nombre": "Fester Impertap Sucursal Tula",
-        "direccion": "Actualizar dirección en Pages CMS",
-        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
-        "telefono": "Actualizar teléfono",
-        "maps_url": "https://share.google/TA6thCnQzLceiszvi",
-        "imagen": "/assets/impertap-tula.webp",
-        "mapa_imagen": "/assets/mapa-tula.webp"
-      }
-    ]
-  }
-  
+  "items": [
+    {
+      "orden": 1,
+      "id": "pachuca-rio",
+      "nombre": "Fester Impertap Sucursal Pachuca Río",
+      "direccion": "C. Hacienda de Loreto, Real de Minas, 42090 Pachuca de Soto, Hgo.",
+      "horario": "Lun–vie 08:00–17:00 · Sáb 08:00–14:00",
+      "telefono": "771 299 5538",
+      "maps_url": "https://share.google/86NdKELNaFx3iT6y9",
+      "imagen": "/assets/impertap-pachuca.webp",
+      "mapa_imagen": "/assets/mapa-pachuca-rio.webp"
+    },
+    {
+      "orden": 2,
+      "id": "pachuca-canal",
+      "nombre": "Fester Impertap Sucursal Pachuca Canal",
+      "direccion": "Canal 207 A, Ampliación Santa Julia, 42080 Pachuca de Soto, Hgo.",
+      "horario": "Lun–vie 08:00–17:00 · Sáb 08:00–14:00",
+      "telefono": "771 219 7654",
+      "maps_url": "https://share.google/Kp1c2odRqm0047XJ7",
+      "imagen": "/assets/impertap-pachuca.webp",
+      "mapa_imagen": "/assets/mapa-pachuca-canal.webp"
+    },
+    {
+      "orden": 3,
+      "id": "mineral",
+      "nombre": "Fester Impertap Sucursal Mineral de la Reforma",
+      "direccion": "Blvd. Nuevo Hidalgo 106, Valle Dorado, 42083, Hgo.",
+      "horario": "Lun–vie 08:30–18:00 · Sáb 08:30–14:00",
+      "telefono": "771 369 4475",
+      "maps_url": "https://share.google/8KRq3HXEtJrvrcMU5",
+      "imagen": "/assets/impertap-pachuca.webp",
+      "mapa_imagen": "/assets/mapa-mineral.webp"
+    },
+    {
+      "orden": 4,
+      "id": "tulancingo",
+      "nombre": "Fester Impertap Sucursal Tulancingo",
+      "direccion": "Gral. Lázaro Cárdenas 107, Centro, 43600 Tulancingo, Hgo.",
+      "horario": "Lun–vie 08:00–18:00 · Sáb 08:00–14:00",
+      "telefono": "775 111 2697",
+      "maps_url": "https://share.google/IUX8ePxchRgRseaMI",
+      "imagen": "/assets/impertap-tulancingo.webp",
+      "mapa_imagen": "/assets/mapa-tulancingo.webp"
+    },
+    {
+      "orden": 5,
+      "id": "tula",
+      "nombre": "Fester Impertap Sucursal Tula",
+      "direccion": "Blvd. Tula–Iturbe s/n, El Salitre, 42808 Tula de Allende, Hgo.",
+      "horario": "Lun–vie 08:00–18:00 · Sáb 08:00–14:00",
+      "telefono": "773 732 0117",
+      "maps_url": "https://share.google/TA6thCnQzLceiszvi",
+      "imagen": "/assets/impertap-tula.webp",
+      "mapa_imagen": "/assets/mapa-tula.webp"
+    }
+  ]
+}

@@ -1,8 +1,48 @@
 {
-    "eyebrow": "SISTEMAS DE IMPERMEABILIZACIÓN PROFESIONAL",
-    "titulo": "PROTECCIÓN DEFINITIVA EN MATERIAL Y APLICACIÓN",
-    "descripcion": "Distribuidor autorizado Fester en Hidalgo. Impermeabilizantes acrílicos y prefabricados con garantía por escrito.",
-    "boton_titulo": "Calcular presupuesto",
-    "boton_link": "#presupuestos"
-  }
-  
+  "eyebrow": "Distribuidor autorizado · Pachuca, Hgo.",
+  "titulo": "MATERIAL Y APLICACIÓN",
+  "titulo_acento": "PROFESIONAL",
+  "descripcion": "Encuentra el sistema Fester indicado para tu obra. Compara presupuestos por metro cuadrado y consulta tu proyecto por WhatsApp.",
+  "boton_titulo": "Calcular presupuesto",
+  "boton_link": "#presupuestos",
+  "diapositivas": [
+    {
+      "etiqueta": "Aplicación profesional",
+      "imagen": "/assets/hero.webp",
+      "alt": "Aplicación de impermeabilizante en una cubierta",
+      "titulo": "Sistemas de impermeabilización Fester",
+      "descripcion": "Material y mano de obra para tu proyecto.",
+      "boton_titulo": "Calcular presupuesto",
+      "boton_link": "#presupuestos"
+    },
+    {
+      "etiqueta": "Sucursal · Pachuca",
+      "imagen": "/assets/impertap-pachuca.webp",
+      "alt": "Fachada de Fester Impertap en Pachuca",
+      "titulo": "Fester Impertap Pachuca",
+      "descripcion": "Encuentra material y asesoría en sucursal.",
+      "boton_titulo": "Ver sucursales",
+      "boton_link": "#ubicaciones"
+    },
+    {
+      "etiqueta": "Sucursal · Tula",
+      "imagen": "/assets/impertap-tula.webp",
+      "alt": "Fachada de Fester Impertap en Tula",
+      "titulo": "Fester Impertap Tula",
+      "descripcion": "Consulta la ubicación y los horarios de atención.",
+      "boton_titulo": "Ubicar sucursal",
+      "boton_link": "#ubicaciones",
+      "sucursal": "tula"
+    },
+    {
+      "etiqueta": "Sucursal · Tulancingo",
+      "imagen": "/assets/impertap-tulancingo.webp",
+      "alt": "Fachada de Fester Impertap en Tulancingo",
+      "titulo": "Fester Impertap Tulancingo",
+      "descripcion": "Consulta la ubicación y los horarios de atención.",
+      "boton_titulo": "Ver mapa de Tulancingo",
+      "boton_link": "#ubicaciones",
+      "sucursal": "tulancingo"
+    }
+  ]
+}
