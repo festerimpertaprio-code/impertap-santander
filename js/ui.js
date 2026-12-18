@@ -1,5 +1,5 @@
 export const $ = (selector) => document.querySelector(selector);
-export const params = new URLSearchParams(location.search);
+export const params = new URLSearchParams(globalThis.location?.search);
 export const number = new Intl.NumberFormat("es-MX", { maximumFractionDigits: 2 });
 export const escapeHTML = (value) =>
   String(value ?? "").replace(
@@ -9,8 +9,8 @@ export const escapeHTML = (value) =>
 
 export function safeLink(value) {
   try {
-    const url = new URL(value || "#", document.baseURI);
-    return ["http:", "https:"].includes(url.protocol) ? url.href : "#";
+    const url = new URL(value || "#", globalThis.document?.baseURI || "https://localhost/");
+    return ["http:", "https:"].includes(url.protocol) ? String(value || "#") : "#";
   } catch {
     return "#";
   }

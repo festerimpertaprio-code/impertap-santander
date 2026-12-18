@@ -6,7 +6,7 @@ import { bindDetails, prepareProducts, productCard } from "./products.js";
 import { $, icon, initNavigation, localImage, escapeHTML as esc, safeLink } from "./ui.js";
 
 function renderHero(hero) {
-  $("#hero .eyebrow").append(hero.eyebrow);
+  $("[data-hero-eyebrow]").textContent = hero.eyebrow;
   $("#hero .hero-title-line").textContent = hero.titulo;
   $("#hero .hero-accent").textContent = hero.titulo_acento || "";
   $("#hero .lead").textContent = hero.descripcion;
@@ -23,7 +23,7 @@ function initGallery(items) {
   grid.innerHTML = items
     .map(
       (project, index) => `<li class="gallery-card">
-    <button class="gallery-tile" type="button" data-gallery-open="${index}" aria-label="Ampliar foto de ${esc(project.titulo)}" aria-haspopup="dialog">
+    <button class="gallery-tile" type="button" data-gallery-open="${index}" aria-label="${esc(project.subtitulo)} ${esc(project.titulo)}. Ampliar fotografía" aria-haspopup="dialog">
       <span class="gallery-picture"><img src="${localImage(project.imagen)}" alt="${esc(project.alt || project.titulo)}" loading="lazy" decoding="async"></span>
       <span class="gallery-caption"><span class="gallery-caption-text"><span class="gallery-category">${esc(project.subtitulo)}</span>
         <strong>${esc(project.titulo)}</strong></span><span class="gallery-expand" aria-hidden="true">${icon("arrow-up-right")}</span></span>
