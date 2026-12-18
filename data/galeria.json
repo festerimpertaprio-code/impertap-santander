@@ -1,0 +1,20 @@
+{
+    "items": [
+      {
+        "titulo": "Sistema Prefabricado",
+        "subtitulo": "Aplicación profesional en losa de concreto",
+        "imagen": "/assets/galeria-prefabricado.webp"
+      },
+      {
+        "titulo": "Sistema Acrílico",
+        "subtitulo": "Protección elastomérica y acabado reflectivo",
+        "imagen": "/assets/galeria-acrilico.webp"
+      },
+      {
+        "titulo": "Aplicación Técnica",
+        "subtitulo": "Personal certificado y garantía por escrito",
+        "imagen": "/assets/galeria-aplicacion.webp"
+      }
+    ]
+  }
+  

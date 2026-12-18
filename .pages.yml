@@ -1,0 +1,80 @@
+media:
+  input: assets
+  output: /assets
+
+content:
+  - name: hero
+    label: "Hero-Banner"
+    type: file
+    path: data/hero.json
+    format: json
+    fields:
+      - { name: eyebrow, label: "Eyebrow (texto superior)", type: string, required: true }
+      - { name: titulo, label: "Título principal", type: string, required: true }
+      - { name: descripcion, label: "Descripción", type: text, required: true }
+      - { name: boton_titulo, label: "Título del botón", type: string, required: true }
+      - { name: boton_link, label: "Link del botón", type: string, required: true }
+
+  - name: sucursales
+    label: "Sucursales"
+    type: file
+    path: data/sucursales.json
+    format: json
+    fields:
+      - name: items
+        label: "Lista de Sucursales"
+        type: object
+        list: true
+        fields:
+          - { name: orden, label: "Orden", type: number, required: true }
+          - { name: nombre, label: "Nombre de la sucursal", type: string, required: true }
+          - { name: direccion, label: "Dirección escrita", type: string, required: true }
+          - { name: horario, label: "Horario", type: string, required: true }
+          - { name: telefono, label: "Teléfono", type: string, required: true }
+          - { name: maps_url, label: "Link de Google Maps", type: string, required: true }
+          - { name: imagen, label: "Imagen de la sucursal", type: image, required: true }
+          - { name: mapa_imagen, label: "Imagen del mapa", type: image }
+
+  - name: productos
+    label: "Productos"
+    type: file
+    path: data/productos.json
+    format: json
+    fields:
+      - name: items
+        label: "Catálogo de Productos"
+        type: object
+        list: true
+        fields:
+          - { name: orden, label: "Orden", type: number, required: true }
+          - { name: nombre, label: "Nombre", type: string, required: true }
+          - { name: imagen, label: "Imagen", type: image, required: true }
+          - { name: durabilidad, label: "Durabilidad (ej. 10 años)", type: string }
+          - { name: tipo, label: "Tipo", type: select, options: { values: ["Acrílico", "Prefabricado", "Asfáltico", "Sellador", "Complemento"] } }
+          - { name: cantidad, label: "Cantidad / Presentación (ej. Cubeta 19 L)", type: string }
+          - { name: rendimiento, label: "Rendimiento (ej. 19 m² / cubeta)", type: string }
+          - { name: precio, label: "Precio (MXN)", type: number }
+          - { name: destacado, label: "¿Destacado en Inicio?", type: boolean }
+          - name: ficha_tecnica
+            label: "Ficha técnica"
+            type: object
+            fields:
+              - { name: usos, label: "Usos", type: text }
+              - { name: preparacion, label: "Preparación de la superficie", type: text }
+              - { name: tiempo_secado, label: "Tiempo de secado", type: text }
+              - { name: nota_referencia, label: "Resumen / Nota de referencia", type: text }
+
+  - name: galeria
+    label: "Galería"
+    type: file
+    path: data/galeria.json
+    format: json
+    fields:
+      - name: items
+        label: "Elementos de Galería"
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: "Título", type: string, required: true }
+          - { name: subtitulo, label: "Subtítulo", type: string, required: true }
+          - { name: imagen, label: "Imagen", type: image, required: true }

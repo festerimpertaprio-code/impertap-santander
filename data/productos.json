@@ -1,0 +1,22 @@
+{
+    "items": [
+      {
+        "orden": 1,
+        "nombre": "Fester Acriton Green Shield",
+        "imagen": "/assets/green.webp",
+        "durabilidad": "6 años",
+        "tipo": "Acrílico",
+        "cantidad": "Cubeta 19 L",
+        "rendimiento": "19 m² / cubeta",
+        "precio": 0,
+        "destacado": true,
+        "ficha_tecnica": {
+          "usos": "Losas de concreto y azoteas expuestas. Acabado reflectivo.",
+          "preparacion": "Superficie limpia, seca y firme. Revisa el primario compatible y las juntas.",
+          "tiempo_secado": "Validar condiciones y tiempos en la ficha del fabricante.",
+          "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
+        }
+      }
+    ]
+  }
+  

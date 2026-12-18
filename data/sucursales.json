@@ -1,0 +1,55 @@
+{
+    "items": [
+      {
+        "orden": 1,
+        "nombre": "Fester Impertap Sucursal Pachuca Rio",
+        "direccion": "Actualizar dirección en Pages CMS",
+        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
+        "telefono": "Actualizar teléfono",
+        "maps_url": "https://share.google/86NdKELNaFx3iT6y9",
+        "imagen": "/assets/impertap-pachuca.webp",
+        "mapa_imagen": "/assets/mapa-pachuca-rio.webp"
+      },
+      {
+        "orden": 2,
+        "nombre": "Fester Impertap Sucursal Pachuca Canal",
+        "direccion": "Actualizar dirección en Pages CMS",
+        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
+        "telefono": "Actualizar teléfono",
+        "maps_url": "https://share.google/Kp1c2odRqm0047XJ7",
+        "imagen": "/assets/impertap-pachuca.webp",
+        "mapa_imagen": "/assets/mapa-pachuca-canal.webp"
+      },
+      {
+        "orden": 3,
+        "nombre": "Fester Impertap Sucursal Mineral de la Reforma",
+        "direccion": "Actualizar dirección en Pages CMS",
+        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
+        "telefono": "Actualizar teléfono",
+        "maps_url": "https://share.google/8KRq3HXEtJrvrcMU5",
+        "imagen": "/assets/impertap-pachuca.webp",
+        "mapa_imagen": "/assets/mapa-mineral.webp"
+      },
+      {
+        "orden": 4,
+        "nombre": "Fester Impertap Sucursal Tulancingo",
+        "direccion": "Actualizar dirección en Pages CMS",
+        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
+        "telefono": "Actualizar teléfono",
+        "maps_url": "https://share.google/IUX8ePxchRgRseaMI",
+        "imagen": "/assets/impertap-tulancingo.webp",
+        "mapa_imagen": "/assets/mapa-tulancingo.webp"
+      },
+      {
+        "orden": 5,
+        "nombre": "Fester Impertap Sucursal Tula",
+        "direccion": "Actualizar dirección en Pages CMS",
+        "horario": "Lunes a Viernes 8:30 - 18:00 | Sábado 9:00 - 14:00",
+        "telefono": "Actualizar teléfono",
+        "maps_url": "https://share.google/TA6thCnQzLceiszvi",
+        "imagen": "/assets/impertap-tula.webp",
+        "mapa_imagen": "/assets/mapa-tula.webp"
+      }
+    ]
+  }
+  
