@@ -1,0 +1,336 @@
+{
+  "items": [
+    {
+      "orden": 1,
+      "id": "fester-acriton-green-shield",
+      "nombre": "FESTER ACRITON GREEN SHIELD",
+      "imagen": "/assets/productos/fester-acriton-green-shield.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "10 años",
+      "rendimiento": "Dos capas: mínimo 1 L/m² en los casos 4.1 y 4.2 de la ficha; en el sistema reforzado 4.3, mínimo 1,2 L/m² con Revoflex o 1,5 L/m² con Acriflex.",
+      "destacado": true,
+      "variantes": [
+        {
+          "idh": "2931270",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": 5697.34
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Impermeabilización reflectiva de techos.",
+        "preparacion": "Retirar partes flojas, polvo y salientes que puedan dañar el sistema.",
+        "tiempo_secado": "Al tacto: 30–40 min en película húmeda de 20 milésimas de pulgada."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-green-shield/SAP_0201WPF010E0.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-GREEN-SHIELD-es_MX.pdf"
+    },
+    {
+      "orden": 2,
+      "id": "festermip-10-app-ps",
+      "nombre": "FESTERMIP 10 APP PS",
+      "imagen": "/assets/productos/festermip-10-app-ps.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos Prefabricados (Membranas, Primarios)",
+      "durabilidad": "",
+      "rendimiento": "8,9 m² útiles por rollo de 10 m lineales.",
+      "destacado": true,
+      "variantes": [
+        {
+          "idh": "1722949",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "1722951",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Impermeabilización con manto asfáltico APP reforzado con poliéster.",
+        "preparacion": "Retirar recubrimientos deteriorados, salientes y material suelto.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-10-app-ps/SAP_0201WBF010ZJ.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-MIP-APP-PS-es_MX.pdf"
+    },
+    {
+      "orden": 3,
+      "id": "fester-vaportite-550",
+      "nombre": "FESTER VAPORTITE 550",
+      "imagen": "/assets/productos/fester-vaportite-550.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos - Capas delgadas",
+      "durabilidad": "",
+      "rendimiento": "Techos: 2 L/m². Superficies verticales: 1,5 L/m².",
+      "destacado": true,
+      "variantes": [
+        {
+          "idh": "1627935",
+          "cantidad": "Tarro 1 L",
+          "color": "Negro",
+          "precio": 2174.3
+        },
+        {
+          "idh": "1628827",
+          "cantidad": "Tarro 4 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1628795",
+          "cantidad": "Cubeta 19 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1628371",
+          "cantidad": "Tambor 200 L",
+          "color": "Negro",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Impermeabilización asfáltica de techos y superficies verticales.",
+        "preparacion": "Eliminar contaminantes, recubrimientos deteriorados y partes flojas.",
+        "tiempo_secado": "Película húmeda de 40 milésimas de pulgada a 25 °C y 50 % de humedad relativa: mínimo 60 min al tacto y 24 h para secado total."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-vaportite-550/SAP_0201WEF015S5.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-VAPORTITE-es_MX.pdf"
+    },
+    {
+      "orden": 4,
+      "id": "fester-acriton-sellador",
+      "nombre": "FESTER ACRITON SELLADOR",
+      "imagen": "/assets/productos/fester-acriton-sellador.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "5 m²/L por mano en techos sin diluir. Para la aplicación diluida indicada en la ficha: 5 m²/L de mezcla 1:1.",
+      "destacado": true,
+      "variantes": [
+        {
+          "idh": "1627607",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1627608",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": 417.25
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Imprimación de superficies antes de aplicar sistemas impermeabilizantes acrílicos.",
+        "preparacion": "Limpiar el soporte de polvo, grasa, ceras y restos de recubrimientos que comprometan la adherencia.",
+        "tiempo_secado": "De 1 a 2 h, según las condiciones de aplicación."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-sellador/SAP_0201WPF013C8.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-SEALANT-es_MX.pdf"
+    },
+    {
+      "orden": 5,
+      "id": "festegral",
+      "nombre": "FESTEGRAL",
+      "imagen": "/assets/productos/festegral.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Aditivos",
+      "durabilidad": "",
+      "rendimiento": "Por cada 50 kg de cemento: 1 kg al 2 % o 2 kg al 4 %.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1630095",
+          "cantidad": "Bolsa 2 kg",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630073",
+          "cantidad": "Bolsa 5 kg",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630121",
+          "cantidad": "Bolsa 20 kg",
+          "color": "",
+          "precio": 957.0
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Reducción de la permeabilidad en concretos y morteros en contacto con humedad.",
+        "preparacion": "En mezcla manual, incorporar el aditivo con el cemento y los agregados antes del agua.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festegral/SAP_0201VHF014S4.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-FESTERGRAL-es_MX.pdf"
+    },
+    {
+      "orden": 6,
+      "id": "fester-cf-890",
+      "nombre": "FESTER CF 890",
+      "imagen": "/assets/productos/fester-cf-890.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Anclaje químico",
+      "durabilidad": "",
+      "rendimiento": "Aplicaciones aproximadas según el perno: 56 con M8, 41 con M10, 28 con M12 y 20 con M16.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1823582",
+          "cantidad": "Cartucho 300 mL",
+          "color": "",
+          "precio": 5680.75
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Anclaje químico de elementos metálicos en concreto, piedra o ladrillo.",
+        "preparacion": "Utilizar un soporte seco, sano y fraguado. Limpiar los elementos metálicos de óxido y grasa.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cf-890/SAP_0201VIF013P7.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-CF-890-es_MX.pdf"
+    },
+    {
+      "orden": 7,
+      "id": "fester-cm-200",
+      "nombre": "FESTER CM-200",
+      "imagen": "/assets/productos/fester-cm-200.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "Un saco de 25 kg produce 14 L de mezcla con 4 L de agua, o 14,5 L con 4,5 L de agua.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "2665670",
+          "cantidad": "Bolsa 5 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "1848425",
+          "cantidad": "Bolsa 25 kg",
+          "color": "Gris",
+          "precio": 1545.24
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Reparación de elementos de concreto con mortero de fraguado rápido.",
+        "preparacion": "Limpiar el concreto de polvo, residuos de curado y recubrimientos anteriores.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cm-200/SAP_0201VLF013X9.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-CM-200-es_MX.pdf"
+    },
+    {
+      "orden": 8,
+      "id": "fester-epoxine-100",
+      "nombre": "FESTER EPOXINE 100",
+      "imagen": "/assets/productos/fester-epoxine-100.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Epoxicos(líquidos especiales)",
+      "durabilidad": "",
+      "rendimiento": "Como imprimación sobre concreto: 4–5 m²/L con 20 % de thinner estándar.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1632133",
+          "cantidad": "Unidad de 4 L (componentes A y B)",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1632132",
+          "cantidad": "Unidad de 4 L (componentes A y B)",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1632136",
+          "cantidad": "Unidad de 4 L (componentes A y B)",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Protección de superficies de concreto, metal o madera con recubrimiento epóxico.",
+        "preparacion": "Para concreto: preparar un sustrato endurecido, seco, limpio y sano, con poro abierto.",
+        "tiempo_secado": "Película húmeda de 4 milésimas de pulgada: máximo 35 min al tacto y 24 h para secado total."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-100/SAP_0201WUF014Q5.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-100-es_MX.pdf"
+    },
+    {
+      "orden": 9,
+      "id": "fester-ft-101",
+      "nombre": "FESTER FT 101",
+      "imagen": "/assets/productos/fester-ft-101.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "CS -Híbrido",
+      "durabilidad": "",
+      "rendimiento": "Un cartucho de 280 mL rinde 31,1 m lineales en una junta de 3 × 3 mm, sin desperdicio.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1894506",
+          "cantidad": "Cartucho 280 mL",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1894505",
+          "cantidad": "Cartucho 280 mL",
+          "color": "Gris",
+          "precio": 3782.06
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Sellado de juntas con movimiento y pegado de elementos en interiores y exteriores.",
+        "preparacion": "Perfilar la junta y retirar polvo, pintura y partículas sueltas. Las paredes deben estar secas y sanas.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-ft-101/SAP_0201PRF014X3.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-FT-101-es_MX.pdf"
+    },
+    {
+      "orden": 10,
+      "id": "festergrout-nm-600",
+      "nombre": "FESTERGROUT NM 600",
+      "imagen": "/assets/productos/festergrout-nm-600.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "5,2 L de mezcla por saco de 10 kg o 15,6 L por saco de 30 kg.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1593908",
+          "cantidad": "Bolsa 10 kg",
+          "color": "Gris",
+          "precio": 500.19
+        },
+        {
+          "idh": "1593907",
+          "cantidad": "Bolsa Grande 30 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Nivelación y relleno bajo maquinaria, placas de apoyo y bases de columnas.",
+        "preparacion": "Preparar una base de concreto limpia y sana, y sellar la cimbra perimetral.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festergrout-nm-600/SAP_0201VBF014S5.html",
+      "url_ficha_tecnica": "https://datasheets.tdx.henkel.com/FESTER-FESTERGROUT-NM-600-es_MX.pdf"
+    }
+  ]
+}

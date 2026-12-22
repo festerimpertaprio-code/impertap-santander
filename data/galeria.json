@@ -1,22 +1,103 @@
 {
   "items": [
     {
-      "titulo": "Cubierta industrial",
-      "subtitulo": "Sistema prefabricado",
-      "imagen": "/assets/galeria-prefabricado.webp",
-      "alt": "Cubierta industrial con mantos impermeables y juntas paralelas"
+      "orden": 1,
+      "categoria": "Trabajos prefabricados",
+      "titulo": "Impermeabilización de azotea",
+      "imagen": "/assets/galeria/prefabricado-01.webp",
+      "alt": "Cubierta roja con detalles impermeabilizados alrededor de domos",
+      "portada": true,
+      "activo": true
     },
     {
-      "titulo": "Azotea residencial",
-      "subtitulo": "Sistema acrílico",
-      "imagen": "/assets/galeria-acrilico.webp",
-      "alt": "Azotea residencial con recubrimiento impermeable blanco"
+      "orden": 2,
+      "categoria": "Trabajos prefabricados",
+      "titulo": "Cubierta impermeabilizada",
+      "imagen": "/assets/galeria/prefabricado-02.webp",
+      "alt": "Azotea roja con sistema prefabricado y vista a edificios",
+      "portada": false,
+      "activo": true
     },
     {
-      "titulo": "Aplicación sobre losa",
-      "subtitulo": "Proceso de aplicación",
-      "imagen": "/assets/galeria-aplicacion.webp",
-      "alt": "Aplicador distribuyendo un recubrimiento en una losa con rodillo"
+      "orden": 3,
+      "categoria": "Trabajos prefabricados",
+      "titulo": "Manto prefabricado en azotea",
+      "imagen": "/assets/galeria/prefabricado-03.webp",
+      "alt": "Cubierta roja con líneas visibles de unión entre mantos",
+      "portada": false,
+      "activo": true
+    },
+    {
+      "orden": 4,
+      "categoria": "Trabajos prefabricados",
+      "titulo": "Protección de cubierta residencial",
+      "imagen": "/assets/galeria/prefabricado-04.webp",
+      "alt": "Azotea con mantos rojos y tinaco",
+      "portada": false,
+      "activo": true
+    },
+    {
+      "orden": 5,
+      "categoria": "Trabajos prefabricados",
+      "titulo": "Impermeabilización junto a instalaciones",
+      "imagen": "/assets/galeria/prefabricado-05.webp",
+      "alt": "Cubierta roja con instalaciones de agua y vista urbana",
+      "portada": false,
+      "activo": true
+    },
+    {
+      "orden": 6,
+      "categoria": "Trabajos prefabricados",
+      "titulo": "Cubierta con calentador solar",
+      "imagen": "/assets/galeria/prefabricado-06.webp",
+      "alt": "Sistema prefabricado rojo junto a un calentador solar",
+      "portada": false,
+      "activo": true
+    },
+    {
+      "orden": 7,
+      "categoria": "Trabajos prefabricados",
+      "titulo": "Acabado prefabricado en azotea",
+      "imagen": "/assets/galeria/prefabricado-07.webp",
+      "alt": "Azotea protegida con mantos rojos y muro perimetral",
+      "portada": false,
+      "activo": true
+    },
+    {
+      "orden": 1,
+      "categoria": "Trabajos de acrílico",
+      "titulo": "Azotea con recubrimiento acrílico",
+      "imagen": "/assets/galeria/acrilico-01.webp",
+      "alt": "Cubierta con recubrimiento rojizo y pretiles",
+      "portada": true,
+      "activo": true
+    },
+    {
+      "orden": 2,
+      "categoria": "Trabajos de acrílico",
+      "titulo": "Acabado acrílico en azotea",
+      "imagen": "/assets/galeria/acrilico-02.webp",
+      "alt": "Azotea con recubrimiento rojizo y vista a la ciudad",
+      "portada": false,
+      "activo": true
+    },
+    {
+      "orden": 3,
+      "categoria": "Trabajos de acrílico",
+      "titulo": "Protección acrílica de cubierta",
+      "imagen": "/assets/galeria/acrilico-03.webp",
+      "alt": "Detalle de cubierta con recubrimiento rojo",
+      "portada": false,
+      "activo": true
+    },
+    {
+      "orden": 1,
+      "categoria": "Otros",
+      "titulo": "Punto de atención Impertap",
+      "imagen": "/assets/galeria/otros-01.webp",
+      "alt": "Módulo de atención Impertap con toldo rojo y exhibición de productos",
+      "portada": true,
+      "activo": true
     }
   ]
 }

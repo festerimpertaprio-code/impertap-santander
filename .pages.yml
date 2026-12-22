@@ -62,26 +62,34 @@ content:
         type: object
         list: true
         fields:
-          - { name: id, label: "Identificador para enlaces", type: string }
           - { name: orden, label: "Orden", type: number, required: true }
+          - { name: id, label: "Identificador", type: string, required: true }
           - { name: nombre, label: "Nombre", type: string, required: true }
           - { name: imagen, label: "Imagen", type: image, required: true }
-          - { name: durabilidad, label: "Durabilidad (ej. 10 años)", type: string }
-          - { name: tipo, label: "Tipo", type: select, options: { values: ["Acrílico", "Prefabricado", "Asfáltico", "Sellador", "Complemento", "Poliuretano"] } }
-          - { name: etiqueta, label: "Etiqueta del material", type: string }
-          - { name: unidad, label: "Unidad de precio", type: string }
-          - { name: cantidad, label: "Cantidad / Presentación (ej. Cubeta 19 L)", type: string }
-          - { name: rendimiento, label: "Rendimiento (ej. 19 m² / cubeta)", type: string }
-          - { name: precio, label: "Precio (MXN)", type: number }
-          - { name: destacado, label: "¿Destacado en Inicio?", type: boolean }
+          - { name: tipo, label: "Categoría", type: string }
+          - { name: etiqueta, label: "Subcategoría", type: string }
+          - { name: durabilidad, label: "Durabilidad", type: string }
+          - { name: rendimiento, label: "Rendimiento", type: text }
+          - { name: destacado, label: "Destacado", type: boolean }
+          - { name: activo, label: "Activo", type: boolean }
+          - name: variantes
+            label: "Presentaciones"
+            type: object
+            list: true
+            fields:
+              - { name: idh, label: "IDH", type: string }
+              - { name: cantidad, label: "Presentación", type: string }
+              - { name: color, label: "Color", type: string }
+              - { name: precio, label: "Precio de menudeo MXN", type: number }
           - name: ficha_tecnica
             label: "Ficha técnica"
             type: object
             fields:
               - { name: usos, label: "Usos", type: text }
-              - { name: preparacion, label: "Preparación de la superficie", type: text }
+              - { name: preparacion, label: "Preparación", type: text }
               - { name: tiempo_secado, label: "Tiempo de secado", type: text }
-              - { name: nota_referencia, label: "Resumen / Nota de referencia", type: text }
+          - { name: url_oficial, label: "Ficha oficial", type: string }
+          - { name: pdf_tecnico, label: "PDF técnico", type: string }
 
   - name: galeria
     label: "Galería"
@@ -90,11 +98,14 @@ content:
     format: json
     fields:
       - name: items
-        label: "Elementos de Galería"
+        label: "Fotografías de proyectos"
         type: object
         list: true
         fields:
+          - { name: orden, label: "Orden", type: number, required: true }
+          - { name: categoria, label: "Categoría", type: select, required: true, options: { values: ["Trabajos prefabricados", "Trabajos de acrílico", "Otros"] } }
           - { name: titulo, label: "Título", type: string, required: true }
-          - { name: subtitulo, label: "Subtítulo", type: string, required: true }
           - { name: imagen, label: "Imagen", type: image, required: true }
-          - { name: alt, label: "Descripción de imagen", type: string }
+          - { name: alt, label: "Descripción de imagen", type: string, required: true }
+          - { name: portada, label: "Portada de categoría", type: boolean, default: false }
+          - { name: activo, label: "Activo", type: boolean, default: true }

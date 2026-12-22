@@ -18,6 +18,22 @@ export function initBranches(items) {
   const list = $(".branch-list");
   list.innerHTML = branches.map(branchCard).join("");
   const links = [...list.querySelectorAll(".branch-link")];
+  const mobile = window.matchMedia("(max-width: 700px)");
+  const meta = section.querySelector(".branch-map-meta");
+  const detail = (iconName, value, phone = false) => {
+    if (!value) return null;
+    const row = document.createElement("div");
+    const symbol = document.createElement("span");
+    symbol.className = `ico branch-meta-icon branch-meta-${iconName}`;
+    symbol.setAttribute("aria-hidden", "true");
+    row.append(symbol);
+    const digits = String(value).replace(/[^0-9+]/g, "");
+    const text = document.createElement(phone && /^\+?\d{7,15}$/.test(digits) ? "a" : "span");
+    if (text.tagName === "A") text.href = `tel:${digits}`;
+    text.textContent = value;
+    row.append(text);
+    return row;
+  };
   function show(index) {
     const branch = branches[index];
     links.forEach((link, i) => {
@@ -28,11 +44,23 @@ export function initBranches(items) {
     map.src = (branch.mapa_imagen || branch.imagen).replace(/^\/assets\//, "assets/");
     map.alt = (branch.mapa_imagen ? "Mapa ilustrado de " : "") + branch.nombre;
     $("#branch-map-name").textContent = branch.nombre;
+    meta.replaceChildren(...[
+      detail("address", branch.direccion),
+      detail("hours", branch.horario),
+      detail("phone", branch.telefono, true),
+    ].filter(Boolean));
     $(".map-pin").href = links[index].href;
     $(".map-pin").setAttribute("aria-label", "Abrir en Google Maps: " + branch.nombre);
   }
   links.forEach((link, i) => {
-    for (const type of ["pointerenter", "focus", "click"]) link.addEventListener(type, () => show(i));
+    link.addEventListener("pointerenter", () => {
+      if (!mobile.matches) show(i);
+    });
+    link.addEventListener("focus", () => show(i));
+    link.addEventListener("click", event => {
+      if (mobile.matches) event.preventDefault();
+      show(i);
+    });
   });
   function showById(id) {
     show(

@@ -2,163 +2,3615 @@
   "items": [
     {
       "orden": 1,
-      "id": "acriton-10",
-      "nombre": "Fester Acriton Green Shield",
-      "imagen": "/assets/green.webp",
+      "id": "fester-acriton-green-shield",
+      "nombre": "FESTER ACRITON GREEN SHIELD",
+      "imagen": "/assets/productos/fester-acriton-green-shield.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
       "durabilidad": "10 años",
-      "tipo": "Acrílico",
-      "etiqueta": "Acrílico",
-      "cantidad": "Cubeta 19 L",
-      "rendimiento": "19 m² / cubeta",
-      "unidad": "cubeta",
-      "precio": 2890,
+      "rendimiento": "Dos capas: mínimo 1 L/m² en los casos 4.1 y 4.2 de la ficha; en el sistema reforzado 4.3, mínimo 1,2 L/m² con Revoflex o 1,5 L/m² con Acriflex.",
       "destacado": true,
+      "variantes": [
+        {
+          "idh": "2931270",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Losas de concreto y azoteas expuestas. Acabado reflectivo.",
-        "preparacion": "Superficie limpia, seca y firme. Revisa el primario compatible y las juntas.",
-        "tiempo_secado": "Validar condiciones y tiempos en la ficha del fabricante.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Impermeabilización reflectiva de techos.",
+        "preparacion": "Retirar partes flojas, polvo y salientes que puedan dañar el sistema.",
+        "tiempo_secado": "Al tacto: 30–40 min en película húmeda de 20 milésimas de pulgada."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-green-shield/SAP_0201WPF010E0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-GREEN-SHIELD-es_MX.pdf",
+      "activo": true
     },
     {
       "orden": 2,
-      "id": "festermip",
-      "nombre": "Festermip APP Gravilla",
-      "imagen": "/assets/app.webp",
+      "id": "festermip-10-app-ps",
+      "nombre": "FESTERMIP 10 APP PS",
+      "imagen": "/assets/productos/festermip-10-app-ps.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos Prefabricados (Membranas, Primarios)",
       "durabilidad": "",
-      "tipo": "Prefabricado",
-      "etiqueta": "Prefabricado · APP",
-      "cantidad": "Rollo 10 m²",
-      "rendimiento": "8.9 m² / rollo",
-      "unidad": "rollo",
-      "precio": 1680,
+      "rendimiento": "8,9 m² útiles por rollo de 10 m lineales.",
       "destacado": true,
+      "variantes": [
+        {
+          "idh": "1722949",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "1722951",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Membrana prefabricada para cubiertas y losas de concreto.",
-        "preparacion": "Revisa la compatibilidad del primario y el traslape indicado en ficha.",
-        "tiempo_secado": "El sistema se instala mediante termofusión por personal capacitado.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Impermeabilización con manto asfáltico APP reforzado con poliéster.",
+        "preparacion": "Retirar recubrimientos deteriorados, salientes y material suelto.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-10-app-ps/SAP_0201WBF010ZJ.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIP-APP-PS-es_MX.pdf",
+      "activo": true
     },
     {
       "orden": 3,
-      "id": "vaportite",
-      "nombre": "Fester Vaportite 550",
-      "imagen": "/assets/vaportite.webp",
+      "id": "fester-vaportite-550",
+      "nombre": "FESTER VAPORTITE 550",
+      "imagen": "/assets/productos/fester-vaportite-550.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos – Capas delgadas",
       "durabilidad": "",
-      "tipo": "Asfáltico",
-      "etiqueta": "Asfáltico",
-      "cantidad": "Cubeta 19 L",
-      "rendimiento": "12.65 m² / cubeta",
-      "unidad": "cubeta",
-      "precio": 2390,
+      "rendimiento": "Techos: 2 L/m². Superficies verticales: 1,5 L/m².",
       "destacado": true,
+      "variantes": [
+        {
+          "idh": "1627935",
+          "cantidad": "Tarro 1 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1628827",
+          "cantidad": "Tarro 4 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1628795",
+          "cantidad": "Cubeta 19 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1628371",
+          "cantidad": "Tambor 200 L",
+          "color": "Negro",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Cimientos y como barrera de vapor. Confirma el sistema para cada superficie.",
-        "preparacion": "Retira polvo y material suelto. Revisa la imprimación según el soporte.",
-        "tiempo_secado": "El intervalo depende de la capa y las condiciones de ventilación.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Impermeabilización asfáltica de techos y superficies verticales.",
+        "preparacion": "Eliminar contaminantes, recubrimientos deteriorados y partes flojas.",
+        "tiempo_secado": "Película húmeda de 40 milésimas de pulgada a 25 °C y 50 % de humedad relativa: mínimo 60 min al tacto y 24 h para secado total."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-vaportite-550/SAP_0201WEF015S5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-VAPORTITE-es_MX.pdf",
+      "activo": true
     },
     {
       "orden": 4,
-      "id": "sellador",
-      "nombre": "Fester Acriton Sellador",
-      "imagen": "/assets/primer.webp",
+      "id": "fester-acriton-sellador",
+      "nombre": "FESTER ACRITON SELLADOR",
+      "imagen": "/assets/productos/fester-acriton-sellador.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
       "durabilidad": "",
-      "tipo": "Sellador",
-      "etiqueta": "Sellador · Primario",
-      "cantidad": "Cubeta 19 L",
-      "rendimiento": "95 m² / cubeta",
-      "unidad": "cubeta",
-      "precio": 1180,
+      "rendimiento": "5 m²/L por mano en techos sin diluir. Para la aplicación diluida indicada en la ficha: 5 m²/L de mezcla 1:1.",
       "destacado": true,
+      "variantes": [
+        {
+          "idh": "1627607",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1627608",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Primario para sistemas acrílicos sobre concreto, mortero y otras superficies compatibles.",
-        "preparacion": "Aplica sobre superficie limpia y estable. Consulta el sistema completo.",
-        "tiempo_secado": "Verifica el secado de la capa antes de seguir con el impermeabilizante.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Imprimación de superficies antes de aplicar sistemas impermeabilizantes acrílicos.",
+        "preparacion": "Limpiar el soporte de polvo, grasa, ceras y restos de recubrimientos que comprometan la adherencia.",
+        "tiempo_secado": "De 1 a 2 h, según las condiciones de aplicación."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-sellador/SAP_0201WPF013C8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-SEALANT-es_MX.pdf",
+      "activo": true
     },
     {
       "orden": 5,
-      "id": "hibrido",
-      "nombre": "Fester Acriton Híbrido",
-      "imagen": "/assets/hybrid.webp",
-      "durabilidad": "Hasta 25 años",
-      "tipo": "Poliuretano",
-      "etiqueta": "Híbrido",
-      "cantidad": "Cubeta 19 L",
-      "rendimiento": "12.7 m² / cubeta",
-      "unidad": "cubeta",
-      "precio": 5290,
+      "id": "festalum",
+      "nombre": "FESTALUM",
+      "imagen": "/assets/productos/festalum.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Membranas de protección",
+      "durabilidad": "",
+      "rendimiento": "",
       "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1628393",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Azoteas y techos de lámina con el sistema compatible de Fester.",
-        "preparacion": "Inspecciona empalmes, fijaciones y canalones antes de aplicar.",
-        "tiempo_secado": "Considera las condiciones ambientales y el espesor de aplicación.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Es de rápida aplicación y excelente brochabilidad Brinda protección anticorrosiva Libre de tolueno, por lo que el producto es amigable con el medio ambiente",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festalum/SAP_0201W1F014S0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTALUM-es_MX.pdf"
     },
     {
       "orden": 6,
-      "id": "acrIflex",
-      "nombre": "Fester Acriflex",
-      "imagen": "/assets/mesh.webp",
+      "id": "festegral",
+      "nombre": "FESTEGRAL",
+      "imagen": "/assets/productos/festegral.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Aditivos",
       "durabilidad": "",
-      "tipo": "Complemento",
-      "etiqueta": "Refuerzo · Poliéster",
-      "cantidad": "Rollo 1.10 × 100 m",
-      "rendimiento": "100 m² / rollo",
-      "unidad": "rollo",
-      "precio": 1470,
+      "rendimiento": "Por cada 50 kg de cemento: 1 kg al 2 % o 2 kg al 4 %.",
       "destacado": false,
+      "variantes": [
+        {
+          "idh": "1630095",
+          "cantidad": "Bolsa 2 kg",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630073",
+          "cantidad": "Bolsa 5 kg",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630121",
+          "cantidad": "Bolsa 20 kg",
+          "color": "",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Membrana de refuerzo para zonas críticas o sistemas completos compatibles.",
-        "preparacion": "Prepara los cortes y traslapes según la especificación del sistema.",
-        "tiempo_secado": "El secado depende del impermeabilizante que se combine con la malla.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Reducción de la permeabilidad en concretos y morteros en contacto con humedad.",
+        "preparacion": "En mezcla manual, incorporar el aditivo con el cemento y los agregados antes del agua.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festegral/SAP_0201VHF014S4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERGRAL-es_MX.pdf",
+      "activo": true
     },
     {
       "orden": 7,
-      "id": "cr66",
-      "nombre": "Fester CR-66 Fibre Force",
-      "imagen": "/assets/cr66.webp",
+      "id": "fester-a3",
+      "nombre": "FESTER A3",
+      "imagen": "/assets/productos/pendiente.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
       "durabilidad": "",
-      "tipo": "Complemento",
-      "etiqueta": "Cementoso · Reforzado",
-      "cantidad": "Juego 35 kg",
-      "rendimiento": "14 m² / juego",
-      "unidad": "juego",
-      "precio": 2680,
+      "rendimiento": "",
       "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "2092471",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2092467",
+          "cantidad": "Cubeta 4 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2092472",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2092468",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Recubrimiento cementoso flexible para sustratos minerales compatibles.",
-        "preparacion": "Revisa la humedad del soporte y la preparación de los componentes en ficha.",
-        "tiempo_secado": "Consulta en ficha el tiempo entre capas y de puesta en servicio.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Secado Rápido en 3 horas En blanco reduce la temperatura interior No forma barrera de vapor",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-a3/SAP_0201WPF010ZO.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-A-FIBRATADO-es_MX.pdf"
     },
     {
       "orden": 8,
-      "id": "proshield",
-      "nombre": "Fester Acriton Proshield Max",
-      "imagen": "/assets/proshield.webp",
-      "durabilidad": "12 años",
-      "tipo": "Acrílico",
-      "etiqueta": "Acrílico",
-      "cantidad": "Cubeta 19 L",
-      "rendimiento": "12.7 m² / cubeta",
-      "unidad": "cubeta",
-      "precio": 3490,
+      "id": "fester-a5",
+      "nombre": "FESTER A5",
+      "imagen": "/assets/productos/pendiente.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
       "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "2092469",
+          "cantidad": "Cubeta 4 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2092473",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2092470",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2092474",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
       "ficha_tecnica": {
-        "usos": "Mantenimiento y renovación de impermeabilización en cubiertas compatibles.",
-        "preparacion": "Inspecciona el recubrimiento existente y corrige desprendimientos.",
-        "tiempo_secado": "Consulta el intervalo de secado según el sistema y el clima.",
-        "nota_referencia": "Resumen de referencia. Consulta la ficha oficial para definir el sistema y la aplicación."
-      }
+        "usos": "Secado Rápido en 3 horas En blanco reduce la temperatura interior No forma barrera de vapor",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-a5/SAP_0201WPF010ZN.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-A-FIBRATADO-es_MX.pdf"
+    },
+    {
+      "orden": 9,
+      "id": "fester-a5-fibratado",
+      "nombre": "FESTER A5 FIBRATADO",
+      "imagen": "/assets/productos/fester-a5-fibratado.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "3042855",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "3042854",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Secado Rápido en 3 horas En blanco reduce la temperatura interior No forma barrera de vapor",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-a5-fibratado/SAP_0201WPF013B8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-A-FIBRATADO-es_MX.pdf"
+    },
+    {
+      "orden": 10,
+      "id": "fester-a7",
+      "nombre": "FESTER A7",
+      "imagen": "/assets/productos/pendiente.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "2100424",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2100421",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Secado Rápido en 3 horas En blanco reduce la temperatura interior No forma barrera de vapor",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-a7/SAP_0201WPF010ZM.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-A-FIBRATADO-es_MX.pdf"
+    },
+    {
+      "orden": 11,
+      "id": "fester-acriflex",
+      "nombre": "FESTER ACRIFLEX",
+      "imagen": "/assets/productos/fester-acriflex.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Otros impermeabilizantes",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2503518",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Alta resistencia a los esfuerzos de tensión Excelente flexibilidad Resiste todo tipo de condiciones climáticas",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriflex/SAP_0201WYF013C3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRIFLEX-es_MX.pdf"
+    },
+    {
+      "orden": 12,
+      "id": "fester-acriton-fachadas-rugoso",
+      "nombre": "FESTER ACRITON FACHADAS RUGOSO",
+      "imagen": "/assets/productos/fester-acriton-fachadas-rugoso.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1627929",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1622119",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1622120",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Cubre fisuras y grietas Protege superficies contra rayos UV Resistencia a la formación de hongos",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-fachadas-rugoso/SAP_0201WPF013C5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-Facades-Rough-es_MX.pdf"
+    },
+    {
+      "orden": 13,
+      "id": "fester-acriton-green-shield-fachadas-liso",
+      "nombre": "FESTER ACRITON GREEN-SHIELD FACHADAS LISO",
+      "imagen": "/assets/productos/fester-acriton-green-shield-fachadas-liso.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "3053066",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Alta reflectividad Con microesferas y efecto de aislante térmico Alta resistencia al ensuciamiento",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-green-shield-fachadas-liso/SAP_0201WPF013C6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-FACHADAS-LISO-es_MX.pdf"
+    },
+    {
+      "orden": 14,
+      "id": "fester-acriton-hibrido",
+      "nombre": "FESTER ACRITON HIBRIDO",
+      "imagen": "/assets/productos/fester-acriton-hibrido.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "3053067",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Protección avanzada hasta 25 años. Mantiene sus cualidades a través del tiempo. Aplicación eficiente por medio de aspersión.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-hibrido/SAP_0201WPF014Y6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTERHIBRIDO-es_MX.pdf"
+    },
+    {
+      "orden": 15,
+      "id": "fester-acriton-proshield-max-12-anos",
+      "nombre": "FESTER ACRITON PROSHIELD MAX 12 AÑOS",
+      "imagen": "/assets/productos/fester-acriton-proshield-max-12-anos.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "12 años",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2970387",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2970386",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Propiedades de hidro repelencia y perleo Secado extra rápido Mejor desempeño y mayor durabilidad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-proshield-max-12-aos/SAP_0201WPA07FT2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-PROSHIELD-12aos-es_MX.pdf"
+    },
+    {
+      "orden": 16,
+      "id": "fester-acriton-proshield-max-4-anos",
+      "nombre": "FESTER ACRITON PROSHIELD MAX 4 AÑOS",
+      "imagen": "/assets/productos/fester-acriton-proshield-max-4-anos.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "4 años",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2970398",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2970397",
+          "cantidad": "Cubeta 4 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2970394",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2970393",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Propiedades de hidro repelencia y perleo Secado extra rápido Mejor desempeño y mayor durabilidad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-proshield-max-4-aos/SAP_0201WPA070E5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-PROSHIELD-MAX-4-aos-es_MX.pdf"
+    },
+    {
+      "orden": 17,
+      "id": "fester-acriton-proshield-max-6-anos",
+      "nombre": "FESTER ACRITON PROSHIELD MAX 6 AÑOS",
+      "imagen": "/assets/productos/fester-acriton-proshield-max-6-anos.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "6 años",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2970391",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2970392",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2972554",
+          "cantidad": "Tambor 200 L",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Propiedades de hidro repelencia y perleo Secado extra rápido Mejor desempeño y mayor durabilidad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-proshield-max-6-aos/SAP_0201WPA070E4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-PROSHIELD-MAX-6-aos-es_MX.pdf"
+    },
+    {
+      "orden": 18,
+      "id": "fester-acriton-resanador",
+      "nombre": "FESTER ACRITON RESANADOR",
+      "imagen": "/assets/productos/fester-acriton-resanador.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1627633",
+          "cantidad": "Caja 1 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1629151",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1627599",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Resana fisuras y grietas Excelente adherencia sobre concreto y mortero Una vez seco, resiste el contacto con el agua",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-resanador/SAP_0201WPF013C7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-PATCHING-es_MX.pdf"
+    },
+    {
+      "orden": 19,
+      "id": "fester-ad",
+      "nombre": "FESTER AD",
+      "imagen": "/assets/productos/fester-ad.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Fortificadores",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2004800",
+          "cantidad": "Tarro 1 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2004796",
+          "cantidad": "Tarro 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2004795",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Mejora la dureza superficial de los acabados Prolonga la vida útil de los acabados Mejora la adherencia del tirol, pasta y yeso",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-ad/SAP_0201VGF013D0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-AD-es_MX.pdf"
+    },
+    {
+      "orden": 20,
+      "id": "fester-acriton-proshield-max-8-anos",
+      "nombre": "FESTER Acriton Proshield Max 8 Años",
+      "imagen": "/assets/productos/fester-acriton-proshield-max-8-anos.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "8 años",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2970395",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2972556",
+          "cantidad": "Cubeta 4 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2970390",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2970388",
+          "cantidad": "Cubeta 19 L",
+          "color": "Verde",
+          "precio": null
+        },
+        {
+          "idh": "2970389",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Propiedades de hidro repelencia y perleo Secado extra rápido Mejor desempeño y mayor durabilidad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-acriton-proshield-max-8-aos/SAP_0201WPA070E3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ACRITON-PROSHIELD-MAX-8-aos-es_MX.pdf"
+    },
+    {
+      "orden": 21,
+      "id": "fester-banda-flex-pvc",
+      "nombre": "FESTER BANDA FLEX PVC",
+      "imagen": "/assets/productos/fester-banda-flex-pvc.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2597828",
+          "cantidad": "Rollo 25m",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2597826",
+          "cantidad": "Rollo 25m",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2597827",
+          "cantidad": "Rollo 25m",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Excelente resistencia al ataque de aguas negras, de mar y substancias químicas. Resistencia al deterioro por intemperismo y abrasión mecánica. Facilidad de manejo en obra, colocación y vulcanizado.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-banda-flex-pvc/SAP_0201VEF013E8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-BANDA-FLEX-PVC-es_MX.pdf"
+    },
+    {
+      "orden": 22,
+      "id": "fester-boquillas-mezcladoras",
+      "nombre": "FESTER BOQUILLAS MEZCLADORAS",
+      "imagen": "/assets/productos/fester-boquillas-mezcladoras.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Anclaje químico",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2931067",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Mezcla precisa y homogénea los dos componentes Mayor resistencia del anclaje Velocidad del curado más rápido",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-boquillas-mezcladoras/SAP_0201VIF01969.html",
+      "pdf_tecnico": ""
+    },
+    {
+      "orden": 23,
+      "id": "fester-cf-1000",
+      "nombre": "FESTER CF 1000",
+      "imagen": "/assets/productos/fester-cf-1000.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2930615",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "No encoge Ideal para perforaciones tipo diamante Soporta hasta 27 toneladas por anclaje",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cf-1000/SAP_0201VEF013O3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CF-1000-es_MX.pdf"
+    },
+    {
+      "orden": 24,
+      "id": "fester-cf-890",
+      "nombre": "FESTER CF 890",
+      "imagen": "/assets/productos/fester-cf-890.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Anclaje químico",
+      "durabilidad": "",
+      "rendimiento": "Aplicaciones aproximadas según el perno: 56 con M8, 41 con M10, 28 con M12 y 20 con M16.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1823582",
+          "cantidad": "Cartucho 300 mL",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Anclaje químico de elementos metálicos en concreto, piedra o ladrillo.",
+        "preparacion": "Utilizar un soporte seco, sano y fraguado. Limpiar los elementos metálicos de óxido y grasa.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cf-890/SAP_0201VIF013P7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CF-890-es_MX.pdf",
+      "activo": true
+    },
+    {
+      "orden": 25,
+      "id": "fester-cimbrafest-dc-350",
+      "nombre": "FESTER CIMBRAFEST DC-350",
+      "imagen": "/assets/productos/fester-cimbrafest-dc-350.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1852739",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1853051",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil aplicación No es tóxico por inhalación Favorece el acabado del concreto",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cimbrafest-dc-350/SAP_0201VEF013Q4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CIMBRAFEST-DC-350-es_MX.pdf"
+    },
+    {
+      "orden": 26,
+      "id": "fester-cl-52",
+      "nombre": "FESTER CL-52",
+      "imagen": "/assets/productos/fester-cl-52.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2622499",
+          "cantidad": "Cubeta 4 L",
+          "color": "Azul",
+          "precio": null
+        },
+        {
+          "idh": "2622500",
+          "cantidad": "Cubeta 19 L",
+          "color": "Azul",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Secado extra rápido Libre de solventes Cumple con la norma DIN EN 14891",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cl-52/SAP_0201WPF013S1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CL-52-es_MX.pdf"
+    },
+    {
+      "orden": 27,
+      "id": "fester-cm-100",
+      "nombre": "FESTER CM-100",
+      "imagen": "/assets/productos/fester-cm-100.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1948694",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Protege el acero de refuerzo Mejora el puente de adherencia Contiene inhibidores de corrosión",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cm-100/SAP_0201VLF013X8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CM-100-es_MX.pdf"
+    },
+    {
+      "orden": 28,
+      "id": "fester-cm-200",
+      "nombre": "FESTER CM-200",
+      "imagen": "/assets/productos/fester-cm-200.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "Un saco de 25 kg produce 14 L de mezcla con 4 L de agua, o 14,5 L con 4,5 L de agua.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "2665670",
+          "cantidad": "Bolsa 5 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "1848425",
+          "cantidad": "Bolsa 25 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Reparación de elementos de concreto con mortero de fraguado rápido.",
+        "preparacion": "Limpiar el concreto de polvo, residuos de curado y recubrimientos anteriores.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cm-200/SAP_0201VLF013X9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CM-200-es_MX.pdf",
+      "activo": true
+    },
+    {
+      "orden": 29,
+      "id": "fester-cm-200-express",
+      "nombre": "FESTER CM-200 EXPRESS",
+      "imagen": "/assets/productos/fester-cm-200-express.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2961252",
+          "cantidad": "Cubeta 5 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "2961436",
+          "cantidad": "Lata 1 L",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "2964816",
+          "cantidad": "Bolsa 25 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fraguado extra rápido Excelente resistencia a la compresión Fácil de preparar",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cm-200-express/SAP_0201VLF010E2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CM-200-EXPRESS-es_MX.pdf"
+    },
+    {
+      "orden": 30,
+      "id": "fester-cm-201",
+      "nombre": "FESTER CM-201",
+      "imagen": "/assets/productos/fester-cm-201.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2665671",
+          "cantidad": "Bolsa 5 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "1848427",
+          "cantidad": "Bolsa 25 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "De fácil preparación, aplicación y no escurre No requiere primario Rápido fraguado",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cm-201/SAP_0201VLF013Y0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CM-201-es_MX.pdf"
+    },
+    {
+      "orden": 31,
+      "id": "fester-cm-202",
+      "nombre": "FESTER CM-202",
+      "imagen": "/assets/productos/fester-cm-202.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2665674",
+          "cantidad": "Bolsa 5 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "1848426",
+          "cantidad": "Bolsa 25 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "De fácil preparación, aplicación y no escurre No requiere primario Resiste inmersión constante en agua",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cm-202/SAP_0201VLF013Y1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CM-202-es_MX.pdf"
+    },
+    {
+      "orden": 32,
+      "id": "fester-cr-65",
+      "nombre": "FESTER CR-65",
+      "imagen": "/assets/productos/fester-cr-65.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Lechadas cementosas rígidas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1630119",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Impermeabilizante cementoso en capa rígida Evita filtraciones, salitre y humedad ascendente Compatible con concreto, cimientos y cisternas",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cr-65/SAP_0201WHF014C9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CR-65-es_MX.pdf"
+    },
+    {
+      "orden": 33,
+      "id": "fester-cr-66",
+      "nombre": "FESTER CR-66",
+      "imagen": "/assets/productos/fester-cr-66.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Lechadas cementosas flexibles",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2804150",
+          "cantidad": "Conjunto 7 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "2804381",
+          "cantidad": "Conjunto 35 kg",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2803768",
+          "cantidad": "Conjunto 35 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Cubre grietas y fisuras de hasta 4 mm con refuerzo FIBRE FORCE® Aplicación sencilla con brocha, rodillo o llana No requiere curado adicional tras su aplicación",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cr-66/SAP_0201WJF014D0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CR-66-es_MX.pdf"
+    },
+    {
+      "orden": 34,
+      "id": "fester-cr-nanotech-99",
+      "nombre": "FESTER CR-NANOTECH 99+",
+      "imagen": "/assets/productos/fester-cr-nanotech-99.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Lechadas cementosas rígidas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2126735",
+          "cantidad": "Cubeta 24 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "2126733",
+          "cantidad": "Cubeta 24 kg",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Solución impermeable para concretos Obtura fisuras de hasta 4 mm Aumenta la resistencia a la compresión 5%",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cr-nanotech-99/SAP_0201WHF014D1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CR-NANOTECH-99-es_MX.pdf"
+    },
+    {
+      "orden": 35,
+      "id": "fester-cr-nanotech-admix",
+      "nombre": "FESTER CR-NANOTECH ADMIX",
+      "imagen": "/assets/productos/fester-cr-nanotech-admix.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Aditivos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2126736",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Obtura fisuras de hasta 0.4 mm Solución preventiva contra el salitre Aumenta la resistencia a la compresión 10%",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cr-nanotech-admix/SAP_0201VHF014D2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CR-NANOTECH-ADMIX-es_MX.pdf"
+    },
+    {
+      "orden": 36,
+      "id": "fester-curafest-mc-320",
+      "nombre": "FESTER CURAFEST MC-320",
+      "imagen": "/assets/productos/fester-curafest-mc-320.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1852738",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1852752",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil de aplicar Retarda la evaporación de agua del concreto Reduce la aparición de agrietamientos",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-curafest-mc-320/SAP_0201VEF014N8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CURAFEST-MC-320-es_MX.pdf"
+    },
+    {
+      "orden": 37,
+      "id": "fester-curafest-sellador-mc-330",
+      "nombre": "FESTER CURAFEST SELLADOR MC-330",
+      "imagen": "/assets/productos/fester-curafest-sellador-mc-330.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1852736",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1852754",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil de aplicar Alto rendimiento No escurre al ser aplicado",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-curafest-sellador-mc-330/SAP_0201VEF014N9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-CURAFEST-SELLADOR-MC-330-es_MX.pdf"
+    },
+    {
+      "orden": 38,
+      "id": "fester-drenante",
+      "nombre": "FESTER DRENANTE",
+      "imagen": "/assets/productos/fester-drenante.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Membranas para techos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2139690",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Permite el libre flujo de agua hacia los desagües, facilitando un drenaje continuo. Previene humedad, salitre y hongos en cimentaciones y áreas subterráneas, al evitar acumulación de agua. Largo tiempo de servicio, no se degrada al estar en contacto permanente con la tierra, el agua y la humedad.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-drenante/SAP_0201W5F014P5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-DRENANTE-es_MX.pdf"
+    },
+    {
+      "orden": 39,
+      "id": "fester-elastofest",
+      "nombre": "FESTER ELASTOFEST",
+      "imagen": "/assets/productos/fester-elastofest.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "Selladores asfálticos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1621105",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Pisos de depósitos de agua Banquetas, plazas y pisos industriales No absorbe agua.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-elastofest/SAP_0201PZF014Q3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ELASTOFEST-es_MX.pdf"
+    },
+    {
+      "orden": 40,
+      "id": "fester-endumin",
+      "nombre": "FESTER ENDUMIN",
+      "imagen": "/assets/productos/fester-endumin.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1630112",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Aumenta la durabilidad de la superficie Reduce la necesidad de reparación de concreto Evita el desprendimiento de polvo",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-endumin/SAP_0201VEF014Q4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ENDUMIN-es_MX.pdf"
+    },
+    {
+      "orden": 41,
+      "id": "fester-epoxine-100",
+      "nombre": "FESTER EPOXINE 100",
+      "imagen": "/assets/productos/fester-epoxine-100.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos epóxicos",
+      "durabilidad": "",
+      "rendimiento": "Como imprimación sobre concreto: 4–5 m²/L con 20 % de thinner estándar.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1632133",
+          "cantidad": "Unidad de 4 L (componentes A y B)",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1632132",
+          "cantidad": "Unidad de 4 L (componentes A y B)",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1632136",
+          "cantidad": "Unidad de 4 L (componentes A y B)",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Protección de superficies de concreto, metal o madera con recubrimiento epóxico.",
+        "preparacion": "Para concreto: preparar un sustrato endurecido, seco, limpio y sano, con poro abierto.",
+        "tiempo_secado": "Película húmeda de 4 milésimas de pulgada: máximo 35 min al tacto y 24 h para secado total."
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-100/SAP_0201WUF014Q5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-100-es_MX.pdf",
+      "activo": true
+    },
+    {
+      "orden": 42,
+      "id": "fester-epoxine-200",
+      "nombre": "FESTER EPOXINE 200",
+      "imagen": "/assets/productos/fester-epoxine-200.webp",
+      "tipo": "",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "1632131",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-200/SAP_0201VEF014Q6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-200-es_MX.pdf"
+    },
+    {
+      "orden": 43,
+      "id": "fester-epoxine-220",
+      "nombre": "FESTER EPOXINE 220",
+      "imagen": "/assets/productos/fester-epoxine-220.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1632120",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Alta fluidez Aplicación con equipos sencillos de inyección Genera liga en el concreto",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-220/SAP_0201VLF014Q7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-220-es_MX.pdf"
+    },
+    {
+      "orden": 44,
+      "id": "fester-epoxine-300-primer",
+      "nombre": "FESTER EPOXINE 300 PRIMER",
+      "imagen": "/assets/productos/fester-epoxine-300-primer.webp",
+      "tipo": "",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "1632119",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-300-primer/SAP_0201VLF014Q9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-300-PRIMER-es_MX.pdf"
+    },
+    {
+      "orden": 45,
+      "id": "fester-epoxine-300-resanador",
+      "nombre": "FESTER EPOXINE 300 RESANADOR",
+      "imagen": "/assets/productos/fester-epoxine-300-resanador.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1632118",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Resiste impacto directo Libre de solventes No sufre contracción o expansión",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-300-resanador/SAP_0201VLF012L6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-300-RESANADOR-es_MX.pdf"
+    },
+    {
+      "orden": 46,
+      "id": "fester-epoxine-500",
+      "nombre": "FESTER EPOXINE 500",
+      "imagen": "/assets/productos/fester-epoxine-500.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos epóxicos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1640813",
+          "cantidad": "Lata 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1647807",
+          "cantidad": "Lata 4 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Resistente a la abrasión. Protege los elementos contra el deterioro Recubrimiento epóxico de acabado vidriado",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-500/SAP_0201WUF014R0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-500-es_MX.pdf"
+    },
+    {
+      "orden": 47,
+      "id": "fester-epoxine-500-primer",
+      "nombre": "FESTER EPOXINE 500 PRIMER",
+      "imagen": "/assets/productos/fester-epoxine-500-primer.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos epóxicos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1647805",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Facilidad de aplicación. Alta penetración en el concreto mejorando la adherencia. Curado rápido.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-500-primer/SAP_0201WUF014R1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-500-PRIMER-es_MX.pdf"
+    },
+    {
+      "orden": 48,
+      "id": "fester-epoxine-510-terracota",
+      "nombre": "FESTER EPOXINE 510 TERRACOTA",
+      "imagen": "/assets/productos/fester-epoxine-510-terracota.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos epóxicos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1647821",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Resistente a la abrasión. Protege los elementos contra el deterioro Recubrimiento epóxico de acabado vidriado",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-510-terracota/SAP_0201WUF014R2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-510-es_MX.pdf"
+    },
+    {
+      "orden": 49,
+      "id": "fester-epoxine-600-grout",
+      "nombre": "FESTER EPOXINE 600 GROUT",
+      "imagen": "/assets/productos/fester-epoxine-600-grout.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1632117",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Soporta vibración sin fisurarse No sufre contracciones Producto libre de solventes",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-600-grout/SAP_0201VBF014R3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-600-es_MX.pdf"
+    },
+    {
+      "orden": 50,
+      "id": "fester-epoxine-800-grout",
+      "nombre": "FESTER EPOXINE 800 GROUT",
+      "imagen": "/assets/productos/pendiente.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "1632116",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "No sufre contracciones Producto libre de solventes Puede ponerse en operación en 3 días",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-800-grout/SAP_0201VBF014R4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-800-es_MX.pdf"
+    },
+    {
+      "orden": 51,
+      "id": "fester-epoxine-900",
+      "nombre": "FESTER EPOXINE 900",
+      "imagen": "/assets/productos/fester-epoxine-900.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "Selladores epóxicos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1632115",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Protege las juntas de concreto contra el desgaste prematuro. Absorbe parte de los movimientos de las juntas. Puede quedar expuesto o recibir recubrimientos de acabado.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxine-900/SAP_0201P0F014R5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXINE-900-es_MX.pdf"
+    },
+    {
+      "orden": 52,
+      "id": "fester-epoxy-joint",
+      "nombre": "FESTER EPOXY-JOINT",
+      "imagen": "/assets/productos/fester-epoxy-joint.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "Selladores epóxicos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1632114",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Protege el concreto contra ataque químico Puede aplicarse en cámaras frías No requiere primario",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-epoxy-joint/SAP_0201P0F014R6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-EPOXY-JOINT-es_MX.pdf"
+    },
+    {
+      "orden": 53,
+      "id": "fester-espuma-expansiva",
+      "nombre": "FESTER ESPUMA EXPANSIVA",
+      "imagen": "/assets/productos/fester-espuma-expansiva.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Espumas de Construcción",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1949381",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Expansión rápida, segura, efectiva y ligera Aisla humedad, temperatura, ruido e insectos Amortigua vibraciones",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-espuma-expansiva/SAP_0201VFF014R7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-ESPUMA-EXPANSIVA-es_MX.pdf"
+    },
+    {
+      "orden": 54,
+      "id": "fester-ferrofest-g",
+      "nombre": "FESTER FERROFEST G",
+      "imagen": "/assets/productos/fester-ferrofest-g.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1630103",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "No sufre contracciones Estabilidad dimensional Resistencia rápida a la compresión",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-ferrofest-g/SAP_0201VBF014R9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FERROFEST-G-es_MX.pdf"
+    },
+    {
+      "orden": 55,
+      "id": "fester-ferrofest-i",
+      "nombre": "FESTER FERROFEST I",
+      "imagen": "/assets/productos/fester-ferrofest-i.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Otros impermeabilizantes",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1630099",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Elimina la aparición del salitre Puede se aplicado en interiores y exteriores Adhiere sobre superficies con humedad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-ferrofest-i/SAP_0201WYF012N0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FERROFEST-I-es_MX.pdf"
+    },
+    {
+      "orden": 56,
+      "id": "fester-festerplast",
+      "nombre": "FESTER FESTERPLAST",
+      "imagen": "/assets/productos/fester-festerplast.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Reparadores de Concreto",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1632102",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Tiene excelente adherencia No cambia de volumen al endurecer No requiere primer",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-festerplast/SAP_0201VLF014S9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERPLAST-es_MX.pdf"
+    },
+    {
+      "orden": 57,
+      "id": "fester-fexpan",
+      "nombre": "FESTER FEXPAN",
+      "imagen": "/assets/productos/fester-fexpan.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1622121",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "No se pudre por lo que protege la base del piso. Puede usarse como cimbra perdida, generando secciones uniformes para el sellado de juntas. Por sus medidas puede adaptarse a cualquier peralte de losa.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-fexpan/SAP_0201VEF014T2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FEXPAN-es_MX.pdf"
+    },
+    {
+      "orden": 58,
+      "id": "fester-fibrafest",
+      "nombre": "FESTER FIBRAFEST",
+      "imagen": "/assets/productos/fester-fibrafest.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Aditivos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1643247",
+          "cantidad": "Bolsa 100g",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1643220",
+          "cantidad": "Bolsa 600g",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Reduce la segregación Incrementa la resistencia a la flexión Sustituye la malla electro-soldada",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-fibrafest/SAP_0201VHF014T3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FIBRAFEST-es_MX.pdf"
+    },
+    {
+      "orden": 59,
+      "id": "fester-filtro",
+      "nombre": "FESTER FILTRO",
+      "imagen": "/assets/productos/fester-filtro.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Membranas para techos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2139702",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Permite el libre flujo de agua hacia los desagües, facilitando un drenaje continuo. Previene humedad, salitre y hongos en cimentaciones y áreas subterráneas, al evitar acumulación de agua. Filtra el agua, dejando pasar líquidos pero reteniendo partículas finas de tierra para evitar obstrucciones.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-filtro/SAP_0201W5F014T5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FILTRO-es_MX.pdf"
+    },
+    {
+      "orden": 60,
+      "id": "fester-ft-101",
+      "nombre": "FESTER FT 101",
+      "imagen": "/assets/productos/fester-ft-101.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "Selladores híbridos",
+      "durabilidad": "",
+      "rendimiento": "Un cartucho de 280 mL rinde 31,1 m lineales en una junta de 3 × 3 mm, sin desperdicio.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1894506",
+          "cantidad": "Cartucho 280 mL",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1894505",
+          "cantidad": "Cartucho 280 mL",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Sellado de juntas con movimiento y pegado de elementos en interiores y exteriores.",
+        "preparacion": "Perfilar la junta y retirar polvo, pintura y partículas sueltas. Las paredes deben estar secas y sanas.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-ft-101/SAP_0201PRF014X3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FT-101-es_MX.pdf",
+      "activo": true
+    },
+    {
+      "orden": 61,
+      "id": "fester-ft-201",
+      "nombre": "FESTER FT 201",
+      "imagen": "/assets/productos/fester-ft-201.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "Selladores híbridos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1895914",
+          "cantidad": "Cartucho 280 mL",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "1895915",
+          "cantidad": "Cartucho 280 mL",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1927932",
+          "cantidad": "Tubo Salchicha Aluminio 600 mL",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Flexible por su bajo módulo Resistencia a agua y Rayos UV Adhiere en húmedo",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-ft-201/SAP_0201PRF014X4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FT-201-es_MX.pdf"
+    },
+    {
+      "orden": 62,
+      "id": "fester-hidroprimer-plus-wb",
+      "nombre": "FESTER HIDROPRIMER PLUS WB",
+      "imagen": "/assets/productos/fester-hidroprimer-plus-wb.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos – Capas delgadas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2578780",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2578765",
+          "cantidad": "Botella 4 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "2578764",
+          "cantidad": "Cubeta 19 L",
+          "color": "Negro",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Compatibilidad de sistema: primario para Fester MIP (APP/SBS), Vaportite 550, Microseal 2F, Microfest, Microlastic, Imperfest E; y para selladores Plastic Cement y Elastofest Secado extra rápido: caminable en ~25 min; listo para recibir el sistema en 2 h. Aplicación flexible: superficies secas o húmedas (no mojadas); brocha o rodillo",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-hidroprimer-plus-wb/SAP_0201WEF014Y4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-HIDROPRIMER-PLUS-es_MX.pdf"
+    },
+    {
+      "orden": 63,
+      "id": "fester-imperfacil-nmg-cinta",
+      "nombre": "FESTER IMPERFACIL NMG CINTA",
+      "imagen": "/assets/productos/fester-imperfacil-nmg-cinta.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Cintas Asfálticas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2611163",
+          "cantidad": "Cinta Selladora 1m",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2611164",
+          "cantidad": "Cinta Selladora 10m",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil de aplicar, solo corta y pega Repara filtraciones inmediatamente Sella traslapes y cubre goteras",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfacil-nmg-cinta/SAP_0201WCF014Z1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-NM-LEAKS-TAPE-es_MX.pdf"
+    },
+    {
+      "orden": 64,
+      "id": "fester-imperfest-e",
+      "nombre": "FESTER IMPERFEST E",
+      "imagen": "/assets/productos/fester-imperfest-e.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos – Capas delgadas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1628408",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1628384",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Excelente adherencia Fácil de aplicar No inflamable",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfest-e/SAP_0201WEF014Z6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFEST-E-es_MX.pdf"
+    },
+    {
+      "orden": 65,
+      "id": "fester-imperflex",
+      "nombre": "FESTER IMPERFLEX",
+      "imagen": "/assets/productos/fester-imperflex.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Otros impermeabilizantes",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2503800",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Brinda resistencia longitudinal Previene el deterioro prematuro del sistema Excelente flexibilidad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperflex/SAP_0201WYF014Z8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPLERFLEX-es_MX.pdf"
+    },
+    {
+      "orden": 66,
+      "id": "fester-imperfacil-8-beneficios",
+      "nombre": "FESTER IMPERFÁCIL 8 BENEFICIOS",
+      "imagen": "/assets/productos/fester-imperfacil-8-beneficios.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2485393",
+          "cantidad": "Cubeta 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2485391",
+          "cantidad": "Cubeta 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2485392",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2485040",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2485394",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil de aplicar No requiere mantenimiento constante No requiere mano de obra especializada",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfcil-8-beneficios/SAP_0201WPF014Y8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-8-BENEFITS-es_MX.pdf"
+    },
+    {
+      "orden": 67,
+      "id": "fester-imperfacil-clasico-3-anos",
+      "nombre": "FESTER IMPERFÁCIL CLÁSICO 3 AÑOS",
+      "imagen": "/assets/productos/fester-imperfacil-clasico-3-anos.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "3 años",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2503488",
+          "cantidad": "Cubeta 4 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2503512",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2503487",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2503511",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil de aplicar No requiere mantenimiento constante No requiere mano de obra especializada",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfcil-clsico-3-aos/SAP_0201WPF010N8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-CLASSIC-es_MX.pdf"
+    },
+    {
+      "orden": 68,
+      "id": "fester-imperfacil-clasico-5-anos",
+      "nombre": "FESTER IMPERFÁCIL CLÁSICO 5 AÑOS",
+      "imagen": "/assets/productos/fester-imperfacil-clasico-5-anos.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "5 años",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2503493",
+          "cantidad": "Cubeta 4 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2503496",
+          "cantidad": "Cubeta 4 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2503492",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2503495",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil de aplicar No requiere mantenimiento constante No requiere mano de obra especializada",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfcil-clsico-5-aos/SAP_0201WPF014Y9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-CLASSIC-es_MX.pdf"
+    },
+    {
+      "orden": 69,
+      "id": "fester-imperfacil-nmg-pasta",
+      "nombre": "FESTER IMPERFÁCIL NMG PASTA",
+      "imagen": "/assets/productos/fester-imperfacil-nmg-pasta.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos Revestimientos gruesos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2611165",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Repara filtraciones de agua instantáneamente Adhiere sobre superficies húmedas Seca en 30 minutos*",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfcil-nmg-pasta/SAP_0201WDF014Z0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-NM-LEAKS-PASTE-es_MX.pdf"
+    },
+    {
+      "orden": 70,
+      "id": "fester-imperfacil-no-mas-salitre",
+      "nombre": "FESTER IMPERFÁCIL NO MÁS SALITRE",
+      "imagen": "/assets/productos/fester-imperfacil-no-mas-salitre.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Lechadas cementosas rígidas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2611162",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Listo para usarse de fácil aplicación Para aplicación en interior o exterior Resistente al congelamiento una vez seco",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfcil-no-ms-salitre/SAP_0201WHF012M0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-NM-SALITRE-es_MX.pdf"
+    },
+    {
+      "orden": 71,
+      "id": "fester-imperfacil-repelente-de-agua",
+      "nombre": "FESTER IMPERFÁCIL REPELENTE DE AGUA",
+      "imagen": "/assets/productos/fester-imperfacil-repelente-de-agua.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Impregnaciones (líquidos especiales)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2611161",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Repele el agua y protege contra el deterioro Permite la transmición de humedad acumulada Evita formación de moho y manchas por humedad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfcil-repelente-de-agua/SAP_0201WTF014Z3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-REPELLENT-es_MX.pdf"
+    },
+    {
+      "orden": 72,
+      "id": "fester-imperfacil-total",
+      "nombre": "FESTER IMPERFÁCIL TOTAL",
+      "imagen": "/assets/productos/fester-imperfacil-total.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2503508",
+          "cantidad": "Balde de Acero 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503510",
+          "cantidad": "Balde de Acero 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503502",
+          "cantidad": "Cubeta 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503500",
+          "cantidad": "Cubeta 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503504",
+          "cantidad": "Cubeta 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503501",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503499",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503509",
+          "cantidad": "Balde de Acero 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503507",
+          "cantidad": "Balde de Acero 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2961434",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2961435",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2503503",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Impermeabilizante acrílico base agua, fácil de aplicar y sin necesidad de malla de refuerzo ni mano de obra especializada. Secado rápido entre capas (3 a 5 horas) y curado completo en un solo día. Excelente resistencia al intemperismo, no se cuartea ni se fisura, y mantiene durabilidad a largo plazo.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperfcil-total/SAP_0201WPF014Z4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERFACIL-TOTAL-es_MX.pdf"
+    },
+    {
+      "orden": 73,
+      "id": "fester-imperhome",
+      "nombre": "FESTER IMPERHOME",
+      "imagen": "/assets/productos/fester-imperhome.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos Acrílicos (líquidos)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2088039",
+          "cantidad": "Cubeta 20,5 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2088038",
+          "cantidad": "Cubeta 20,5 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil de aplicar No requiere mantenimiento constante No requiere mano de obra especializada",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-imperhome/SAP_0201WPF012M6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-IMPERHOME-5Y-es_MX.pdf"
+    },
+    {
+      "orden": 74,
+      "id": "fester-integral-a-z",
+      "nombre": "FESTER INTEGRAL A-Z",
+      "imagen": "/assets/productos/fester-integral-a-z.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1630091",
+          "cantidad": "Tarro 1 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630093",
+          "cantidad": "Tarro 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630086",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Obtura de forma instantánea Puede usarse como reparador en muros Puede usarse en depósitos de agua potable",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-integral-a-z/SAP_0201VBF015B2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-INTEGRAL-es_MX.pdf"
+    },
+    {
+      "orden": 75,
+      "id": "fester-microfest",
+      "nombre": "FESTER MICROFEST",
+      "imagen": "/assets/productos/fester-microfest.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos – Capas delgadas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1628813",
+          "cantidad": "Tarro 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1628829",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1629150",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Adhiere sobre superficies secas o húmedas Puede aplicarse en cualquier época del año Fácil de aplicar",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-microfest/SAP_0201WEF015D2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MICROFEST-es_MX.pdf"
+    },
+    {
+      "orden": 76,
+      "id": "fester-microlastic",
+      "nombre": "FESTER MICROLASTIC",
+      "imagen": "/assets/productos/fester-microlastic.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos – Capas delgadas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1628814",
+          "cantidad": "Tarro 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1627931",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1628462",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Impermeabilizante de alta durabilidad. Excelente adherencia en superficies húmedas o secas. Ideal como adhesivo de placas termo aislantes",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-microlastic/SAP_0201WEF01FT8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-Microlastic-es_MX.pdf"
+    },
+    {
+      "orden": 77,
+      "id": "fester-microseal-no-2f",
+      "nombre": "FESTER MICROSEAL NO.2F",
+      "imagen": "/assets/productos/fester-microseal-no-2f.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos – Capas delgadas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1628372",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1628824",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Alta durabilidad. Resiste todo tipo de climas. Aplicado, resiste hasta 70 °C sin degradarse. Sin escurrimiento a altas temperaturas",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-microseal-no-2f/SAP_0201WEF015D3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MICROSEAL-2F-es_MX.pdf"
+    },
+    {
+      "orden": 78,
+      "id": "fester-mix",
+      "nombre": "FESTER MIX",
+      "imagen": "/assets/productos/fester-mix.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Aceleradores de aditivos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1824074",
+          "cantidad": "Bolsa 5 piezas",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630077",
+          "cantidad": "Tarro 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630115",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1630114",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fraguado y resistencias tempranas: fraguado acelerado (≈ 2 h vs. testigo) y resistencias típicas de 130 % a 3 días, 120 % a 7 días y 110 % a 28 días Descimbrado ágil y ahorro en cimbra, ideal cuando el avance de obra es crítico Rinde en clima frío y en procesos continuos: útil para bajas temperaturas, cimbras deslizantes y elementos prefabricados",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-mix/SAP_0201VCF015E0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIX-es_MX.pdf"
+    },
+    {
+      "orden": 79,
+      "id": "fester-pistola-de-extrusion-doble-embolo",
+      "nombre": "FESTER PISTOLA DE EXTRUSIÓN DOBLE EMBOLO",
+      "imagen": "/assets/productos/fester-pistola-de-extrusion-doble-embolo.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Anclaje químico",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2931066",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Precisión en la aplicación Compatible con una amplia gama de materiales de construcción FESTER Diseño ergonómico para uso fácil",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-pistola-de-extrusin-doble-embolo/SAP_0201VIF01C28.html",
+      "pdf_tecnico": ""
+    },
+    {
+      "orden": 80,
+      "id": "fester-plastic-cement",
+      "nombre": "FESTER PLASTIC CEMENT",
+      "imagen": "/assets/productos/fester-plastic-cement.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos – Capas delgadas",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1628806",
+          "cantidad": "Tarro 1 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1628807",
+          "cantidad": "Tarro 4 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1628801",
+          "cantidad": "Cubeta 19 L",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1629149",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Para sistemas impermeables en frío (base agua o solvente) y mantos prefabricados Resiste condiciones climáticas y ambientales. Forma un sello impermeable al agua una vez seco",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-plastic-cement/SAP_0201WEF015F3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-PLASTIC-CEMENT-es_MX.pdf"
+    },
+    {
+      "orden": 81,
+      "id": "fester-polietileno-negro",
+      "nombre": "FESTER POLIETILENO NEGRO",
+      "imagen": "/assets/productos/fester-polietileno-negro.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Membranas para techos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2065835",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Usado para la naturación de azoteas verdes Usado como barrera de vapor bajo losas Impermeabiliza sotanos y estacionamientos",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-polietileno-negro/SAP_0201W5F015F5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-POLIETILENO-es_MX.pdf"
+    },
+    {
+      "orden": 82,
+      "id": "fester-revoflex",
+      "nombre": "FESTER REVOFLEX",
+      "imagen": "/assets/productos/fester-revoflex.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Otros impermeabilizantes",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2503516",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Alta resistencia a los esfuerzos de tensión Excelente flexibilidad Resiste todo tipo de condiciones climáticas",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-revoflex/SAP_0201WYF015M5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-REVOFLEX-es_MX.pdf"
+    },
+    {
+      "orden": 83,
+      "id": "fester-sip-a-650",
+      "nombre": "FESTER SIP A 650",
+      "imagen": "/assets/productos/fester-sip-a-650.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos de poliuretano",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2960153",
+          "cantidad": "Lata 11 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2958123",
+          "cantidad": "Lata 11 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Fácil y rápido de aplicar. Soporta encharcamientos de agua Resiste el contacto con agentes químicos",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-sip-a-650/SAP_0201WVF015O8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-SIP-A-650-es_MX.pdf"
+    },
+    {
+      "orden": 84,
+      "id": "fester-sip-i-620",
+      "nombre": "FESTER SIP I 620",
+      "imagen": "/assets/productos/fester-sip-i-620.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos de poliuretano",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2960152",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "De altos sólidos Buena nivelación Rápido curado",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-sip-i-620/SAP_0201WVF015O9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-SIP-I-620-es_MX.pdf"
+    },
+    {
+      "orden": 85,
+      "id": "fester-sip-p-611",
+      "nombre": "FESTER SIP P 611",
+      "imagen": "/assets/productos/fester-sip-p-611.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos de poliuretano",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2958122",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Libre de solventes orgánicos Fácil aplicación Alta penetración y adherencia en el concreto",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-sip-p-611/SAP_0201WVF012M7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-SIP-P-611-WB-es_MX.pdf"
+    },
+    {
+      "orden": 86,
+      "id": "fester-superseal-p",
+      "nombre": "FESTER SUPERSEAL P",
+      "imagen": "/assets/productos/fester-superseal-p.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "Selladores de poliuretano",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2121993",
+          "cantidad": "Tubo Salchicha Aluminio 600 mL",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "2121992",
+          "cantidad": "Tubo Salchicha Aluminio 600 mL",
+          "color": "Negro",
+          "precio": null
+        },
+        {
+          "idh": "1985719",
+          "cantidad": "Cartucho 300 mL",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1985721",
+          "cantidad": "Cartucho 300 mL",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "1720154",
+          "cantidad": "Cubeta 26,5 L",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Resistencia a la intemperie y al agua Puede someterse a condiciones de -25°C a 70°C No escurre en juntas verticales (hasta 25 mm) y deja juntas limpias (libre de pegajosidad residual)",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-superseal-p/SAP_0201PSF015Q2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-SUPERSEAL-P-es_MX.pdf"
+    },
+    {
+      "orden": 87,
+      "id": "fester-superseal-sl",
+      "nombre": "FESTER SUPERSEAL SL",
+      "imagen": "/assets/productos/fester-superseal-sl.webp",
+      "tipo": "Selladores y resanadores",
+      "etiqueta": "Selladores de poliuretano",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2972951",
+          "cantidad": "Tubo Salchicha Aluminio 825 mL",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2972880",
+          "cantidad": "Cubeta 19 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Excelente resistencia a la intemperie No requiere de un primario y es un producto monocomponente Resistencia a aguas residuales en plantas de tratamiento",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-superseal-sl/SAP_0201PSF015Q3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-SUPERSEAL-SL-es_MX.pdf"
+    },
+    {
+      "orden": 88,
+      "id": "fester-tamices",
+      "nombre": "FESTER TAMICES",
+      "imagen": "/assets/productos/fester-tamices.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Herramientas de anclaje químico, accesorios",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1824075",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Homogeneidad de las mezclas Optimización del uso de materiales Control de calidad consistencia",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-tamices/SAP_0201VJF012M3.html",
+      "pdf_tecnico": ""
+    },
+    {
+      "orden": 89,
+      "id": "festerblanc",
+      "nombre": "FESTERBLANC",
+      "imagen": "/assets/productos/festerblanc.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Membranas de protección",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1630105",
+          "cantidad": "Cubeta 19 L",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "1630109",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1630104",
+          "cantidad": "Cubeta 19 L",
+          "color": "Verde",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Alta reflectividad, flexibilidad, resistencia al intemperismo y duración En color blanco refleja los rayos solares hasta un 85% Forma una capa resistente que previene el deterioro prematuro por intemperización de los sistemas",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festerblanc/SAP_0201W1F012L7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERBLANC-es_MX.pdf"
+    },
+    {
+      "orden": 90,
+      "id": "festerbond",
+      "nombre": "FESTERBOND",
+      "imagen": "/assets/productos/festerbond.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Fortificadores",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1630089",
+          "cantidad": "Tarro 1 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1630090",
+          "cantidad": "Tarro 4 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1630087",
+          "cantidad": "Cubeta 19 L",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1630117",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Actúa como fortificador, adherente y sellador en múltiples aplicaciones Mejora la resistencia a la humedad, abrasión e impacto Compatible con morteros, pastas, masillas, lechadas y pinturas",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festerbond/SAP_0201VGF014S1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERBOND-es_MX.pdf"
+    },
+    {
+      "orden": 91,
+      "id": "festerfelt-no-15",
+      "nombre": "FESTERFELT NO. 15",
+      "imagen": "/assets/productos/festerfelt-no-15.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1639560",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Para impermeabilizar elementos constructivos Resiste ataque de microorganismos y bacterias Soporta movimientos estructurales",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festerfelt-no-15/SAP_0201VEF014S2.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERFELT-es_MX.pdf"
+    },
+    {
+      "orden": 92,
+      "id": "festerflex",
+      "nombre": "FESTERFLEX",
+      "imagen": "/assets/productos/festerflex.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Otros impermeabilizantes",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1649149",
+          "cantidad": "Bolsa 1,1 × 10 m",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "2503519",
+          "cantidad": "Rollo 1,1 × 100 m",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Brinda resistencia multidireccional Previene el deterioro prematuro del sistema Excelente flexibilidad",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festerflex/SAP_0201WYF014S3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERFLEX-es_MX.pdf"
+    },
+    {
+      "orden": 93,
+      "id": "festergrout-nm-400",
+      "nombre": "FESTERGROUT NM 400",
+      "imagen": "/assets/productos/festergrout-nm-400.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2865604",
+          "cantidad": "Bolsa 10 kg",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2865605",
+          "cantidad": "Bolsa Grande 30 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Libre de contracción Libre de cloruros: por lo que no genera problemas de oxidación o corrosión para los metales con que esta en contacto Excelente fluidez",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festergrout-nm-400/SAP_0201VBF012L4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERGROUT-NM-400-es_MX.pdf"
+    },
+    {
+      "orden": 94,
+      "id": "festergrout-nm-600",
+      "nombre": "FESTERGROUT NM 600",
+      "imagen": "/assets/productos/festergrout-nm-600.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "5,2 L de mezcla por saco de 10 kg o 15,6 L por saco de 30 kg.",
+      "destacado": false,
+      "variantes": [
+        {
+          "idh": "1593908",
+          "cantidad": "Bolsa 10 kg",
+          "color": "Gris",
+          "precio": null
+        },
+        {
+          "idh": "1593907",
+          "cantidad": "Bolsa Grande 30 kg",
+          "color": "Gris",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Nivelación y relleno bajo maquinaria, placas de apoyo y bases de columnas.",
+        "preparacion": "Preparar una base de concreto limpia y sana, y sellar la cimbra perimetral.",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festergrout-nm-600/SAP_0201VBF014S5.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERGROUT-NM-600-es_MX.pdf",
+      "activo": true
+    },
+    {
+      "orden": 95,
+      "id": "festergrout-nm-800",
+      "nombre": "FESTERGROUT NM 800",
+      "imagen": "/assets/productos/festergrout-nm-800.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1593892",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Mortero sin contracción para anclaje de maquinaria y pernos Alta resistencia a la compresión (800 kg/cm²) No contiene cloruros ni se oxida en contacto con el acero",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festergrout-nm-800/SAP_0201VBF014S6.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERGROUT-NM-800-es_MX.pdf"
+    },
+    {
+      "orden": 96,
+      "id": "festergrout-nm-af",
+      "nombre": "FESTERGROUT NM AF",
+      "imagen": "/assets/productos/festergrout-nm-af.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1593906",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Ideal para rellenar espacios reducidos Fácil de prepara y usar Libre de cloruros",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festergrout-nm-af/SAP_0201VBF014S7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERGROUT-NM-AF-es_MX.pdf"
+    },
+    {
+      "orden": 97,
+      "id": "festermicide",
+      "nombre": "FESTERMICIDE",
+      "imagen": "/assets/productos/festermicide.webp",
+      "tipo": "",
+      "etiqueta": "Otros morteros y auxiliares",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "1632109",
+          "cantidad": "Lata 4 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1632113",
+          "cantidad": "Barril 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1632111",
+          "cantidad": "Tambor 200 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermicide/SAP_0201VEF014S8.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTERMICIDE-es_MX.pdf"
+    },
+    {
+      "orden": 98,
+      "id": "festermip-15-app-ps",
+      "nombre": "FESTERMIP 15 APP PS",
+      "imagen": "/assets/productos/festermip-15-app-ps.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos Prefabricados (Membranas, Primarios)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1841657",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Verde",
+          "precio": null
+        },
+        {
+          "idh": "1722947",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1722946",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Gran flexibilidad y resistencia a movimientos estructurales. Resiste condiciones bajo tierra. FesterMIP, Impermeabilizante Prefabricado, SBS",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-15-app-ps/SAP_0201WBF010ZI.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIP-APP-PS-es_MX.pdf"
+    },
+    {
+      "orden": 99,
+      "id": "festermip-3-5-sbs-fv",
+      "nombre": "FESTERMIP 3.5 SBS FV",
+      "imagen": "/assets/productos/festermip-3-5-sbs-fv.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos Prefabricados (Membranas, Primarios)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2947250",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Rojo",
+          "precio": null
+        },
+        {
+          "idh": "2947972",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Blanco",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Gran flexibilidad y resistencia a movimientos estructurales. Resiste condiciones bajo tierra y prácticamente todo tipo de climas. Compatible con la mayoría de los sistemas constructivos.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-3-5-sbs-fv/SAP_0201WBF010ZL.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIP-SBS-FV-es_MX.pdf"
+    },
+    {
+      "orden": 100,
+      "id": "festermip-5-sbs-fv",
+      "nombre": "FESTERMIP 5 SBS FV",
+      "imagen": "/assets/productos/festermip-5-sbs-fv.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos Prefabricados (Membranas, Primarios)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1722962",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1722960",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Gran flexibilidad y resistencia a movimientos estructurales. Resiste condiciones bajo tierra y prácticamente todo tipo de climas. Compatible con la mayoría de los sistemas constructivos.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-5-sbs-fv/SAP_0201WBF010ZK.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIP-SBS-FV-es_MX.pdf"
+    },
+    {
+      "orden": 101,
+      "id": "festermip-8-sbs-ps-4-0-mm-gravilla",
+      "nombre": "FESTERMIP 8 SBS PS 4.0 mm Gravilla",
+      "imagen": "/assets/productos/festermip-8-sbs-ps-4-0-mm-gravilla.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Asfálticos Prefabricados (Membranas, Primarios)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1722944",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Blanco",
+          "precio": null
+        },
+        {
+          "idh": "1722945",
+          "cantidad": "Rollo 10 × 1 m",
+          "color": "Rojo",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Gran flexibilidad y resistencia a movimientos estructurales. Resiste condiciones bajo tierra y prácticamente todo tipo de climas. Compatible con la mayoría de los sistemas constructivos.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-8-sbs-ps-4-0-mm-gravilla/SAP_0201WBF015D7.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIP-SBS--PS-es_MX.pdf"
+    },
+    {
+      "orden": 102,
+      "id": "festermip-app-ps-4-0-mm-liso",
+      "nombre": "FESTERMIP APP PS 4.0 mm LISO",
+      "imagen": "/assets/productos/festermip-app-ps-4-0-mm-liso.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Membranas para techos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1720152",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Gran flexibilidad y resistencia a movimientos estructurales. Resiste condiciones bajo tierra. Ideal para impermeabilizar superficies en cualquier tipo de clima tomando en consideración que será recubierto.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-app-ps-4-0-mm-liso/SAP_0201W5F015D4.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIP-APP-LISO-es_MX.pdf"
+    },
+    {
+      "orden": 103,
+      "id": "festermip-sbs-ps-4-0-garden",
+      "nombre": "FESTERMIP SBS PS 4.0 GARDEN",
+      "imagen": "/assets/productos/festermip-sbs-ps-4-0-garden.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Membranas para techos",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1949373",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Rechaza el avance de las raíces gracias a sus aditivos, permitiendo su crecimiento horizontal sin dañarlas ni dañar el manto, lo que prolonga significativamente la vida útil del sistema. Los aditivos antiraíz, no migran ni se deslavan, razón por la que su acción permanece en el manto. Cumple con la resistencia a las raíces de acuerdo a CEN / TS 14416.",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festermip-sbs-ps-4-0-garden/SAP_0201W5F015D9.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-MIP-SBS-GARDEN-es_MX.pdf"
+    },
+    {
+      "orden": 104,
+      "id": "festersip-m-640-mf-640",
+      "nombre": "FESTERSIP M 640 / MF 640",
+      "imagen": "/assets/productos/festersip-m-640-mf-640.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Recubrimientos de poliuretano",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2965675",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Genera perfil antiderrapante Exceletes propiedades de resistencia química Facilidad de uso",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festersip-m-640-mf-640/SAP_0201WVF015P0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-SIP-M-640-es_MX.pdf"
+    },
+    {
+      "orden": 105,
+      "id": "festersip-r-630",
+      "nombre": "FESTERSIP R 630",
+      "imagen": "/assets/productos/festersip-r-630.webp",
+      "tipo": "",
+      "etiqueta": "Recubrimientos de poliuretano",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": false,
+      "variantes": [
+        {
+          "idh": "2960154",
+          "cantidad": "",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festersip-r-630/SAP_0201WVF019R1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-SIP-R-630-es_MX.pdf"
+    },
+    {
+      "orden": 106,
+      "id": "festex-silicon",
+      "nombre": "FESTEX SILICÓN",
+      "imagen": "/assets/productos/festex-silicon.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Impregnaciones (líquidos especiales)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1640179",
+          "cantidad": "Barril 19 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1640178",
+          "cantidad": "Tarro 4 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Forma una barrera protectora transparente que atenúa la acción de la intemperie y lluvia ácida Barrera hidrofugante que reduce la penetración de agua y la acción de lluvia ácida. Mantiene la apariencia original del muro (acabado incoloro, sin película) Permite “respirar” a la superficie, dejando escapar el vapor acumulado en los muros y previene la formación de hongos, musgos y colonias de parásitos sobre la superficie tratada",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festex-silicn/SAP_0201WTF014T0.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTEX-SILICON-es_MX.pdf"
+    },
+    {
+      "orden": 107,
+      "id": "festex-silicon-rp-501",
+      "nombre": "FESTEX SILICÓN RP-501",
+      "imagen": "/assets/productos/festex-silicon-rp-501.webp",
+      "tipo": "Impermeabilizantes",
+      "etiqueta": "Impregnaciones (líquidos especiales)",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "1861800",
+          "cantidad": "Tambor 3,8 L",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "1861799",
+          "cantidad": "Tambor 19 L",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Aplicación rápida y sencilla Resistente a todo tipo de climas Amigable con el medio ambiente y la salud",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/festex-silicn-rp-501/SAP_0201WTF014T1.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER-FESTEX-SILICON-RP-501-es_MX.pdf"
+    },
+    {
+      "orden": 108,
+      "id": "fester-cx-01",
+      "nombre": "Fester CX-01",
+      "imagen": "/assets/productos/fester-cx-01.webp",
+      "tipo": "Morteros y auxiliares",
+      "etiqueta": "Morteros Especiales",
+      "durabilidad": "",
+      "rendimiento": "",
+      "destacado": false,
+      "activo": true,
+      "variantes": [
+        {
+          "idh": "2440261",
+          "cantidad": "Tarro 1 kg",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2140806",
+          "cantidad": "Cubeta 5 kg",
+          "color": "",
+          "precio": null
+        },
+        {
+          "idh": "2140807",
+          "cantidad": "Cubeta 25 kg",
+          "color": "",
+          "precio": null
+        }
+      ],
+      "ficha_tecnica": {
+        "usos": "Obtura filtraciones de agua instantáneamente Puede ser aplicado incluso bajo el agua Proporciona una excelente adherencia",
+        "preparacion": "",
+        "tiempo_secado": ""
+      },
+      "url_oficial": "https://www.fester.com.mx/productos/central-pdp.html/fester-cx-01/SAP_0201VBF014D3.html",
+      "pdf_tecnico": "https://datasheets.tdx.henkel.com/FESTER--CX-01-es_MX.pdf"
     }
   ]
 }

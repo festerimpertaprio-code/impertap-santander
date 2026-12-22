@@ -26,6 +26,8 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "IMPERTAP SANTANDER",
+  "email": "ventas@festerimpertap.com",
+  "telephone": "+52-771-219-7654",
   "url": "https://tudominio.com/",
   "logo": "https://tudominio.com/assets/logo-claro.svg",
   "areaServed": [
@@ -52,6 +54,28 @@
       "name": "Fester Impertap Sucursal Pachuca Río",
       "hasMap": "https://share.google/86NdKELNaFx3iT6y9",
       "telephone": "771 299 5538",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "14:00"
+        }
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "C. Hacienda de Loreto, Real de Minas, 42090 Pachuca de Soto, Hgo.",
@@ -64,6 +88,28 @@
       "name": "Fester Impertap Sucursal Pachuca Canal",
       "hasMap": "https://share.google/Kp1c2odRqm0047XJ7",
       "telephone": "771 219 7654",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "14:00"
+        }
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Canal 207 A, Ampliación Santa Julia, 42080 Pachuca de Soto, Hgo.",
@@ -76,6 +122,28 @@
       "name": "Fester Impertap Sucursal Mineral de la Reforma",
       "hasMap": "https://share.google/8KRq3HXEtJrvrcMU5",
       "telephone": "771 369 4475",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "08:30",
+          "closes": "14:00"
+        }
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Blvd. Nuevo Hidalgo 106, Valle Dorado, 42083, Hgo.",
@@ -88,6 +156,28 @@
       "name": "Fester Impertap Sucursal Tulancingo",
       "hasMap": "https://share.google/IUX8ePxchRgRseaMI",
       "telephone": "775 111 2697",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "14:00"
+        }
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Gral. Lázaro Cárdenas 107, Centro, 43600 Tulancingo, Hgo.",
@@ -100,6 +190,28 @@
       "name": "Fester Impertap Sucursal Tula",
       "hasMap": "https://share.google/TA6thCnQzLceiszvi",
       "telephone": "773 732 0117",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "14:00"
+        }
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Blvd. Tula–Iturbe s/n, El Salitre, 42808 Tula de Allende, Hgo.",
@@ -265,6 +377,7 @@
             <img id="branch-map-image" width="1254" height="1254" alt="" loading="lazy" decoding="async" />
             <figcaption class="map-label">
               <strong id="branch-map-name"></strong>
+              <div class="branch-map-meta" aria-label="Datos de la sucursal"></div>
               <a class="map-pin" target="_blank" rel="noopener"
                 ><span
                   class="ico"
@@ -295,49 +408,36 @@
               ></a>
             </div>
           </div>
-          <div class="quick-stack"><!-- cms:featured --><article class="product-card" data-product="acriton-10">
-    <div class="product-media"><span class="tag">Acrílico · 10 años</span>
-      <img src="assets/green.webp" alt="Fester Acriton Green Shield" loading="lazy" decoding="async"></div>
-    <div class="product-content">
-      <h3>Fester Acriton Green Shield</h3>
-      <div class="specs"><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/ruler.svg')"></span>19 m² / cubeta</span><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/package.svg')"></span>Cubeta 19 L</span></div>
-      <div class="price"><strong>$2,890</strong>
-        <small>MXN / cubeta</small></div>
-      <div class="card-actions"><button type="button" class="btn secondary" data-details="acriton-10" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
-        </div></div></article>
-<article class="product-card" data-product="festermip">
-    <div class="product-media"><span class="tag">Prefabricado · APP</span>
-      <img src="assets/app.webp" alt="Festermip APP Gravilla" loading="lazy" decoding="async"></div>
-    <div class="product-content">
-      <h3>Festermip APP Gravilla</h3>
-      <div class="specs"><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/ruler.svg')"></span>8.9 m² / rollo</span><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/package.svg')"></span>Rollo 10 m²</span></div>
-      <div class="price"><strong>$1,680</strong>
-        <small>MXN / rollo</small></div>
-      <div class="card-actions"><button type="button" class="btn secondary" data-details="festermip" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
-        </div></div></article>
-<article class="product-card" data-product="vaportite">
-    <div class="product-media"><span class="tag">Asfáltico</span>
-      <img src="assets/vaportite.webp" alt="Fester Vaportite 550" loading="lazy" decoding="async"></div>
-    <div class="product-content">
-      <h3>Fester Vaportite 550</h3>
-      <div class="specs"><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/ruler.svg')"></span>12.65 m² / cubeta</span><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/package.svg')"></span>Cubeta 19 L</span></div>
-      <div class="price"><strong>$2,390</strong>
-        <small>MXN / cubeta</small></div>
-      <div class="card-actions"><button type="button" class="btn secondary" data-details="vaportite" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
-        </div></div></article>
-<article class="product-card" data-product="sellador">
-    <div class="product-media"><span class="tag">Sellador · Primario</span>
-      <img src="assets/primer.webp" alt="Fester Acriton Sellador" loading="lazy" decoding="async"></div>
-    <div class="product-content">
-      <h3>Fester Acriton Sellador</h3>
-      <div class="specs"><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/ruler.svg')"></span>95 m² / cubeta</span><span><span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/package.svg')"></span>Cubeta 19 L</span></div>
-      <div class="price"><strong>$1,180</strong>
-        <small>MXN / cubeta</small></div>
-      <div class="card-actions"><button type="button" class="btn secondary" data-details="sellador" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
-        </div></div></article><!-- /cms --></div>
+          <div class="quick-stack"><!-- cms:featured --><article class="product-card" data-product="fester-acriton-green-shield">
+    <div class="product-media"><span class="tag">Recubrimientos Acrílicos (líquidos) · 10 años</span>
+      <img src="assets/productos/fester-acriton-green-shield.webp" alt="FESTER ACRITON GREEN SHIELD" loading="lazy" decoding="async"></div>
+    <div class="product-content"><h3>FESTER ACRITON GREEN SHIELD</h3>
+      <div class="price"><strong>Consultar precio</strong></div>
+      <div class="card-actions"><button type="button" class="btn secondary" data-details="fester-acriton-green-shield" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
+      </div></div></article>
+<article class="product-card" data-product="festermip-10-app-ps">
+    <div class="product-media"><span class="tag">Asfálticos Prefabricados (Membranas, Primarios)</span>
+      <img src="assets/productos/festermip-10-app-ps.webp" alt="FESTERMIP 10 APP PS" loading="lazy" decoding="async"></div>
+    <div class="product-content"><h3>FESTERMIP 10 APP PS</h3>
+      <div class="price"><strong>Consultar precio</strong></div>
+      <div class="card-actions"><button type="button" class="btn secondary" data-details="festermip-10-app-ps" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
+      </div></div></article>
+<article class="product-card" data-product="fester-vaportite-550">
+    <div class="product-media"><span class="tag">Asfálticos – Capas delgadas</span>
+      <img src="assets/productos/fester-vaportite-550.webp" alt="FESTER VAPORTITE 550" loading="lazy" decoding="async"></div>
+    <div class="product-content"><h3>FESTER VAPORTITE 550</h3>
+      <div class="price"><strong>Consultar precio</strong></div>
+      <div class="card-actions"><button type="button" class="btn secondary" data-details="fester-vaportite-550" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
+      </div></div></article>
+<article class="product-card" data-product="fester-acriton-sellador">
+    <div class="product-media"><span class="tag">Recubrimientos Acrílicos (líquidos)</span>
+      <img src="assets/productos/fester-acriton-sellador.webp" alt="FESTER ACRITON SELLADOR" loading="lazy" decoding="async"></div>
+    <div class="product-content"><h3>FESTER ACRITON SELLADOR</h3>
+      <div class="price"><strong>Consultar precio</strong></div>
+      <div class="card-actions"><button type="button" class="btn secondary" data-details="fester-acriton-sellador" aria-haspopup="dialog">Ver detalles técnicos<span class="ico" aria-hidden="true" style="--icon:url('assets/lucide/arrow-up-right.svg')"></span></button>
+      </div></div></article><!-- /cms --></div>
           <p class="section-note">
-            Precios y rendimientos de referencia para el prototipo. Consulta la ficha y confirma
-            disponibilidad al cotizar.
+            Precios de menudeo referenciales. Consulta precios de mayoreo en sucursal o por WhatsApp.
           </p>
         </div>
       </section>
@@ -435,9 +535,6 @@
             <h2 id="gallery-title">GALERÍA DE PROYECTOS</h2>
           </header>
           <ul class="gallery-grid"></ul>
-          <p class="section-note gallery-disclosure">
-            Imágenes ilustrativas de los sistemas y su aplicación.
-          </p>
           <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-dialog-title">
             <div class="gallery-dialog-heading">
               <div aria-live="polite">
@@ -527,11 +624,17 @@
               style="--icon:url('assets/lucide/arrow-up-right.svg')"
             ></span></button
           ><a href="#ubicaciones">Consultar horarios y atención</a>
+          <a href="mailto:ventas@festerimpertap.com">ventas@festerimpertap.com</a>
         </div>
       </div>
       <div class="wrap footer-base">
-        <span data-copyright></span
-        ><button type="button" data-privacy>Aviso de privacidad</button>
+        <span data-copyright></span>
+      </div>
+      <div class="footer-credit-wrap">
+        <a class="footer-credit" href="https://gogasolutions.com/" target="_blank" rel="noopener">
+          <span>Diseñado y desarrollado por</span>
+          <span class="footer-credit-brand"><span class="footer-credit-logo" aria-hidden="true"></span><strong>Goga Solutions</strong></span>
+        </a>
       </div>
     </footer>
     <dialog id="details-dialog" class="drawer" aria-labelledby="dialog-title">
