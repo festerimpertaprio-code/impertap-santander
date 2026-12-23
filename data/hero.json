@@ -1,19 +1,19 @@
 {
   "eyebrow": "Distribuidor autorizado · Pachuca, Hgo.",
   "titulo": "MATERIAL Y APLICACIÓN",
-  "titulo_acento": "PROFESIONAL",
   "descripcion": "Encuentra el sistema Fester indicado para tu obra. Compara presupuestos por metro cuadrado y consulta tu proyecto por WhatsApp.",
   "boton_titulo": "Calcular presupuesto",
   "boton_link": "#presupuestos",
+  "titulo_acento": "PROFESIONAL",
   "diapositivas": [
     {
-      "etiqueta": "Aplicación profesional",
-      "imagen": "/assets/hero.webp",
-      "alt": "Aplicación de impermeabilizante en una cubierta",
-      "titulo": "Sistemas de impermeabilización Fester",
-      "descripcion": "Material y mano de obra para tu proyecto.",
-      "boton_titulo": "Calcular presupuesto",
-      "boton_link": "#presupuestos"
+      "etiqueta": "Asesoría técnica Fester",
+      "imagen": "/assets/hero-stand-fester.webp",
+      "alt": "Módulo de demostración y asesoría técnica Fester de Impertap Santander",
+      "titulo": "Respaldo técnico en cada proyecto",
+      "descripcion": "Asesoría especializada, demostraciones y línea completa Fester para tu obra.",
+      "boton_titulo": "Solicitar asesoría",
+      "boton_link": "https://wa.me/527712197654?text=Hola%20IMPERTAP%20SANTANDER%2C%20me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20t%C3%A9cnica%20sobre%20productos%20Fester%20para%20mi%20proyecto"
     },
     {
       "etiqueta": "Sucursal · Pachuca",
